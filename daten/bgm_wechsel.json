@@ -2297,5 +2297,24 @@
   "erfasst": "2026-11-25",
   "datum": "2026-11-25",
   "datum_art": "im täglichen Abgleich erkannt"
+ },
+ {
+  "gkz": "31206",
+  "gemeinde": "Hagenbrunn",
+  "land": "Niederösterreich",
+  "alt": {
+   "name": "Michael Oberschil",
+   "partei": "ÖVP",
+   "gruppe": "ÖVP"
+  },
+  "neu": {
+   "name": "Rudolf Schwarzböck",
+   "partei": "ÖVP",
+   "gruppe": "ÖVP"
+  },
+  "quelle": "Wikipedia, Artikel Hagenbrunn (Revision vom 28.11.2026)",
+  "erfasst": "2026-11-29",
+  "datum": "2026-11-29",
+  "datum_art": "im täglichen Abgleich erkannt"
  }
 ]

@@ -2316,5 +2316,43 @@
   "erfasst": "2026-11-29",
   "datum": "2026-11-29",
   "datum_art": "im täglichen Abgleich erkannt"
+ },
+ {
+  "gkz": "10412",
+  "gemeinde": "Ollersdorf im Burgenland",
+  "land": "Burgenland",
+  "alt": {
+   "name": "Bernd Strobl",
+   "partei": "ÖVP",
+   "gruppe": "ÖVP"
+  },
+  "neu": {
+   "name": "Maximilian Toth",
+   "partei": "ÖVP",
+   "gruppe": "ÖVP"
+  },
+  "quelle": "Wikipedia, Artikel Ollersdorf im Burgenland (Revision vom 29.11.2026)",
+  "erfasst": "2026-11-30",
+  "datum": "2026-11-30",
+  "datum_art": "im täglichen Abgleich erkannt"
+ },
+ {
+  "gkz": "10419",
+  "gemeinde": "Wörterberg",
+  "land": "Burgenland",
+  "alt": {
+   "name": "Kurt Wagner",
+   "partei": "SPÖ",
+   "gruppe": "SPÖ"
+  },
+  "neu": {
+   "name": "Roland Gradwohl",
+   "partei": "SPÖ",
+   "gruppe": "SPÖ"
+  },
+  "quelle": "Wikipedia, Artikel Wörterberg (Revision vom 29.11.2026)",
+  "erfasst": "2026-11-30",
+  "datum": "2026-11-30",
+  "datum_art": "im täglichen Abgleich erkannt"
  }
 ]

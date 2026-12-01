@@ -7,14 +7,6 @@
 "rev": "2026-11-08",
 "revid": 271981019
 },
-"Absam": {
-"name": "Manfred Schafferer",
-"partei": "Bürgermeister Manfred Schafferer und Team – SPÖ und Parteiunabhängige",
-"wahljahr": 2022,
-"titel": "Absam",
-"rev": "2026-10-01",
-"revid": 270936248
-},
 "Absdorf": {
 "name": "Franz Dam",
 "partei": "ÖVP",
@@ -70,6 +62,14 @@
 "titel": "Admont",
 "rev": "2026-09-20",
 "revid": 270635657
+},
+"Adnet": {
+"name": "Wolfgang Auer",
+"partei": "ÖVP",
+"wahljahr": 2024,
+"titel": "Adnet",
+"rev": "2026-11-29",
+"revid": 272592251
 },
 "Aflenz": {
 "name": "Hubert Lenger",
@@ -167,6 +167,14 @@
 "rev": "2026-09-14",
 "revid": 270484583
 },
+"Alberschwende": {
+"name": "Klaus Sohm",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Alberschwende",
+"rev": "2026-11-29",
+"revid": 272588554
+},
 "Albersdorf-Prebuch": {
 "name": "Robert Schmierdorfer",
 "partei": "ÖVP",
@@ -207,6 +215,14 @@
 "rev": "2026-05-03",
 "revid": 266701034
 },
+"Allentsteig": {
+"name": "Georg Marksteiner",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Allentsteig",
+"rev": "2026-11-29",
+"revid": 272608569
+},
 "Allerheiligen bei Wildon": {
 "name": "Christian Sekli",
 "partei": "ÖVP",
@@ -246,14 +262,6 @@
 "titel": "Alpbach",
 "rev": "2026-10-20",
 "revid": 271473862
-},
-"Altach": {
-"name": "Markus Giesinger",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Altach",
-"rev": "2026-10-29",
-"revid": 271722060
 },
 "Altaussee": {
 "name": "Gerald Loitzl",
@@ -1607,14 +1615,6 @@
 "rev": "2026-05-10",
 "revid": 266955241
 },
-"Bruck an der Mur": {
-"name": "Susanne Kaltenegger",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Bruck an der Mur",
-"rev": "2026-11-17",
-"revid": 272232504
-},
 "Bruckneudorf": {
 "name": "Gerhard Dreiszker",
 "partei": "SPÖ",
@@ -1806,14 +1806,6 @@
 "titel": "Dechantskirchen",
 "rev": "2026-07-08",
 "revid": 268616711
-},
-"Dellach (Gailtal)": {
-"name": "Johannes Lenzhofer",
-"partei": "ÖVP",
-"wahljahr": 2021,
-"titel": "Dellach (Gailtal)",
-"rev": "2026-11-14",
-"revid": 272149297
 },
 "Dellach im Drautal": {
 "name": "Johannes Pirker",
@@ -3191,6 +3183,14 @@
 "rev": "2026-11-12",
 "revid": 272087020
 },
+"Fresach": {
+"name": "Gerhard Altziebler",
+"partei": "FPÖ",
+"wahljahr": 2021,
+"titel": "Fresach",
+"rev": "2026-11-29",
+"revid": 272606707
+},
 "Friedberg (Steiermark)": {
 "name": "Wolfgang Zingl",
 "partei": "SPÖ",
@@ -3223,6 +3223,14 @@
 "rev": "2026-09-26",
 "revid": 270797220
 },
+"Fulpmes": {
+"name": "Johann Deutschmann",
+"partei": "",
+"wahljahr": 2022,
+"titel": "Fulpmes",
+"rev": "2026-11-29",
+"revid": 272601183
+},
 "Furth an der Triesting": {
 "name": "Natascha Partl",
 "partei": "ÖVP",
@@ -3254,14 +3262,6 @@
 "titel": "Fuschl am See",
 "rev": "2026-11-27",
 "revid": 272529596
-},
-"Fußach": {
-"name": "Thomas Fitz",
-"partei": "Zukunft Fussach",
-"wahljahr": 2025,
-"titel": "Fußach",
-"rev": "2026-11-20",
-"revid": 272313218
 },
 "Fügen (Tirol)": {
 "name": "Dominik Mainusch",
@@ -3342,14 +3342,6 @@
 "titel": "Gaishorn am See",
 "rev": "2026-10-12",
 "revid": 271274925
-},
-"Gaißau": {
-"name": "Philip Schlegel",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Gaißau",
-"rev": "2026-10-12",
-"revid": 271263861
 },
 "Gallizien": {
 "name": "Hannes Mak",
@@ -3623,14 +3615,6 @@
 "rev": "2026-06-14",
 "revid": 267932785
 },
-"Gitschtal": {
-"name": "Christian Müller",
-"partei": "FPÖ",
-"wahljahr": 2021,
-"titel": "Gitschtal",
-"rev": "2026-01-31",
-"revid": 263836307
-},
 "Glanegg": {
 "name": "Arnold Pacher",
 "partei": "SPÖ",
@@ -3751,6 +3735,14 @@
 "rev": "2026-08-30",
 "revid": 270100837
 },
+"Goldegg im Pongau": {
+"name": "Hannes Rainer",
+"partei": "ÖVP",
+"wahljahr": 2024,
+"titel": "Goldegg im Pongau",
+"rev": "2026-11-29",
+"revid": 272589495
+},
 "Goldwörth": {
 "name": "Thomas Přihoda",
 "partei": "FPÖ",
@@ -3782,14 +3774,6 @@
 "titel": "Gols",
 "rev": "2026-04-20",
 "revid": 266367768
-},
-"Gosau": {
-"name": "Markus Schmaranzer",
-"partei": "ÖVP",
-"wahljahr": 2021,
-"titel": "Gosau",
-"rev": "2026-11-02",
-"revid": 271844518
 },
 "Grabern": {
 "name": "Hubert Hofstetter",
@@ -4503,6 +4487,14 @@
 "rev": "2026-11-14",
 "revid": 272168297
 },
+"Güssing": {
+"name": "Robert Antoni",
+"partei": "SPÖ",
+"wahljahr": 2022,
+"titel": "Güssing",
+"rev": "2026-11-29",
+"revid": 272587843
+},
 "Güttenbach": {
 "name": "Leo Radakovits",
 "partei": "ÖVP",
@@ -4823,6 +4815,14 @@
 "rev": "2025-10-23",
 "revid": 260869435
 },
+"Haugschlag": {
+"name": "Franz Kuben",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Haugschlag",
+"rev": "2026-11-29",
+"revid": 272595069
+},
 "Haugsdorf": {
 "name": "Florian Nawara",
 "partei": "ÖVP",
@@ -5014,14 +5014,6 @@
 "titel": "Hennersdorf (Niederösterreich)",
 "rev": "2026-10-23",
 "revid": 271566959
-},
-"Hermagor-Pressegger See": {
-"name": "Leopold Astner",
-"partei": "ÖVP",
-"wahljahr": 2021,
-"titel": "Hermagor-Pressegger See",
-"rev": "2026-07-07",
-"revid": 268572344
 },
 "Hernstein": {
 "name": "Michaela Schneidhofer",
@@ -5423,14 +5415,6 @@
 "rev": "2026-11-04",
 "revid": 271878541
 },
-"Hopfgarten in Defereggen": {
-"name": "Markus Tönig",
-"partei": "",
-"wahljahr": 2022,
-"titel": "Hopfgarten in Defereggen",
-"rev": "2026-11-02",
-"revid": 271839050
-},
 "Horitschon": {
 "name": "Gerhard Petschowitsch",
 "partei": "SPÖ",
@@ -5470,14 +5454,6 @@
 "titel": "Häselgehr",
 "rev": "2026-10-19",
 "revid": 271463077
-},
-"Höchst (Vorarlberg)": {
-"name": "Stefan Übelhör",
-"partei": "GRÜNE",
-"wahljahr": 2025,
-"titel": "Höchst (Vorarlberg)",
-"rev": "2026-11-15",
-"revid": 272175875
 },
 "Höfen (Tirol)": {
 "name": "Rüdiger Reyman",
@@ -6135,14 +6111,6 @@
 "rev": "2025-10-21",
 "revid": 260785927
 },
-"Kemeten": {
-"name": "Wolfgang Koller",
-"partei": "SPÖ",
-"wahljahr": 2022,
-"titel": "Kemeten",
-"rev": "2026-11-28",
-"revid": 272563497
-},
 "Kennelbach": {
 "name": "Christoph Vogelmann",
 "partei": "Gemeinsam für Kennelbach",
@@ -6526,14 +6494,6 @@
 "titel": "Kobenz",
 "rev": "2026-11-11",
 "revid": 272085916
-},
-"Kobersdorf": {
-"name": "Andreas Tremmel",
-"partei": "SPÖ",
-"wahljahr": 2022,
-"titel": "Kobersdorf",
-"rev": "2026-10-09",
-"revid": 271190337
 },
 "Koblach": {
 "name": "Gerd Hölzl",
@@ -7022,14 +6982,6 @@
 "titel": "Langenegg",
 "rev": "2026-09-14",
 "revid": 270465773
-},
-"Langenlois": {
-"name": "Harald Leopold",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Langenlois",
-"rev": "2026-09-26",
-"revid": 270802491
 },
 "Langenrohr": {
 "name": "Leopold Figl",
@@ -9399,6 +9351,14 @@
 "rev": "2026-01-26",
 "revid": 263694316
 },
+"Obernberg am Inn": {
+"name": "Martin Bruckbauer",
+"partei": "BOMB",
+"wahljahr": 2021,
+"titel": "Obernberg am Inn",
+"rev": "2026-11-29",
+"revid": 272604827
+},
 "Oberndorf an der Melk": {
 "name": "Walter Seiberl",
 "partei": "ÖVP",
@@ -9623,6 +9583,14 @@
 "rev": "2026-11-08",
 "revid": 271998294
 },
+"Ollersdorf im Burgenland": {
+"name": "Maximilian Toth",
+"partei": "ÖVP",
+"wahljahr": 2022,
+"titel": "Ollersdorf im Burgenland",
+"rev": "2026-11-29",
+"revid": 272599314
+},
 "Opponitz": {
 "name": "Johann Lueger",
 "partei": "ÖVP",
@@ -9806,14 +9774,6 @@
 "titel": "Passail",
 "rev": "2026-11-25",
 "revid": 272465576
-},
-"Paternion": {
-"name": "Manuel Müller",
-"partei": "SPÖ",
-"wahljahr": 2021,
-"titel": "Paternion",
-"rev": "2026-08-31",
-"revid": 270126018
 },
 "Patsch (Tirol)": {
 "name": "Andreas Danler",
@@ -10375,14 +10335,6 @@
 "rev": "2026-08-27",
 "revid": 270026160
 },
-"Premstätten": {
-"name": "Matthias Pokorn",
-"partei": "ÖVP",
-"wahljahr": 2020,
-"titel": "Premstätten",
-"rev": "2026-10-05",
-"revid": 271077125
-},
 "Pressbaum": {
 "name": "Josef Rothensteiner",
 "partei": "ÖVP",
@@ -10430,6 +10382,14 @@
 "titel": "Prutz",
 "rev": "2026-07-10",
 "revid": 268654208
+},
+"Prägraten am Großvenediger": {
+"name": "Gottfried Islitzer",
+"partei": "",
+"wahljahr": 2022,
+"titel": "Prägraten am Großvenediger",
+"rev": "2026-11-29",
+"revid": 272609554
 },
 "Puch bei Hallein": {
 "name": "Barbara Schweitl",
@@ -10734,6 +10694,14 @@
 "titel": "Radfeld",
 "rev": "2026-11-25",
 "revid": 272468891
+},
+"Radmer": {
+"name": "Klaus Gottsbacher",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Radmer",
+"rev": "2026-11-29",
+"revid": 272597718
 },
 "Radstadt": {
 "name": "Harald Gappmaier",
@@ -11343,14 +11311,6 @@
 "rev": "2026-04-17",
 "revid": 266272619
 },
-"Rosegg": {
-"name": "Franz Richau",
-"partei": "BGM",
-"wahljahr": 2021,
-"titel": "Rosegg",
-"rev": "2026-05-16",
-"revid": 267121151
-},
 "Rosenau am Hengstpaß": {
 "name": "Maria Benedetter",
 "partei": "SPÖ",
@@ -11398,14 +11358,6 @@
 "titel": "Rottenbach (Oberösterreich)",
 "rev": "2026-04-13",
 "revid": 266129318
-},
-"Rottenmann": {
-"name": "Günter Gangl",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Rottenmann",
-"rev": "2026-11-28",
-"revid": 272579779
 },
 "Roßbach (Oberösterreich)": {
 "name": "Franz Bernroitner",
@@ -11654,14 +11606,6 @@
 "titel": "Sankt Georgen ob Judenburg",
 "rev": "2026-10-09",
 "revid": 271180002
-},
-"Sankt Jakob im Rosental": {
-"name": "Guntram Perdacher",
-"partei": "SPÖ",
-"wahljahr": 2021,
-"titel": "Sankt Jakob im Rosental",
-"rev": "2026-05-16",
-"revid": 267121184
 },
 "Sankt Jakob im Walde": {
 "name": "Johannes Payerhofer",
@@ -12094,14 +12038,6 @@
 "titel": "Scheffau am Wilden Kaiser",
 "rev": "2026-07-06",
 "revid": 268567414
-},
-"Scheibbs": {
-"name": "David Pöcksteiner",
-"partei": "SPÖ",
-"wahljahr": 2025,
-"titel": "Scheibbs",
-"rev": "2026-09-29",
-"revid": 270871297
 },
 "Scheiblingkirchen-Thernberg": {
 "name": "Waltraud Ungersböck",
@@ -13087,14 +13023,6 @@
 "rev": "2026-05-23",
 "revid": 267309212
 },
-"St. Florian (Linz-Land)": {
-"name": "Bernd Schützeneder",
-"partei": "ÖVP",
-"wahljahr": 2021,
-"titel": "St. Florian (Linz-Land)",
-"rev": "2026-07-07",
-"revid": 268577880
-},
 "St. Florian am Inn": {
 "name": "Bernhard Brait",
 "partei": "ÖVP",
@@ -13238,14 +13166,6 @@
 "titel": "St. Jakob in Haus",
 "rev": "2026-05-14",
 "revid": 267064191
-},
-"St. Johann am Walde": {
-"name": "Konrad Nagl",
-"partei": "ÖVP",
-"wahljahr": 2021,
-"titel": "St. Johann am Walde",
-"rev": "2026-03-23",
-"revid": 265527483
 },
 "St. Johann am Wimberg": {
 "name": "Albert Stürmer",
@@ -13398,6 +13318,14 @@
 "titel": "St. Martin (Niederösterreich)",
 "rev": "2026-08-28",
 "revid": 270035216
+},
+"St. Martin am Tennengebirge": {
+"name": "Johannes Schlager",
+"partei": "ÖVP",
+"wahljahr": 2024,
+"titel": "St. Martin am Tennengebirge",
+"rev": "2026-11-30",
+"revid": 272614689
 },
 "St. Martin im Innkreis": {
 "name": "Benjamin Salhofer",
@@ -13975,14 +13903,6 @@
 "rev": "2026-06-08",
 "revid": 267769495
 },
-"Stockenboi": {
-"name": "Hans-Jörg Kerschbaumer",
-"partei": "FPÖ",
-"wahljahr": 2021,
-"titel": "Stockenboi",
-"rev": "2026-08-28",
-"revid": 270038800
-},
 "Stockerau": {
 "name": "Andrea Völkl",
 "partei": "ÖVP",
@@ -14279,14 +14199,6 @@
 "rev": "2026-11-11",
 "revid": 272084219
 },
-"Tannheim (Tirol)": {
-"name": "Harald Kleiner",
-"partei": "Aktives Tannheim",
-"wahljahr": 2022,
-"titel": "Tannheim (Tirol)",
-"rev": "2026-11-25",
-"revid": 272456748
-},
 "Tarrenz": {
 "name": "Stefan Rueland",
 "partei": "Allgemeine Tarrenzer Liste",
@@ -14527,14 +14439,6 @@
 "rev": "2026-06-05",
 "revid": 267700557
 },
-"Tieschen": {
-"name": "Martin Weber",
-"partei": "SPÖ",
-"wahljahr": 2025,
-"titel": "Tieschen",
-"rev": "2026-08-26",
-"revid": 269998984
-},
 "Tillmitsch": {
 "name": "Walter Novak",
 "partei": "SPÖ",
@@ -14671,14 +14575,6 @@
 "rev": "2026-08-03",
 "revid": 269336397
 },
-"Treffen am Ossiacher See": {
-"name": "Christof Seymann",
-"partei": "SPÖ",
-"wahljahr": 2021,
-"titel": "Treffen am Ossiacher See",
-"rev": "2026-11-18",
-"revid": 272264160
-},
 "Treubach": {
 "name": "Georg Schickbauer",
 "partei": "ÖVP",
@@ -14710,14 +14606,6 @@
 "titel": "Tristach",
 "rev": "2026-06-18",
 "revid": 268040730
-},
-"Trofaiach": {
-"name": "Mario Abl",
-"partei": "SPÖ",
-"wahljahr": 2025,
-"titel": "Trofaiach",
-"rev": "2026-11-21",
-"revid": 272336772
 },
 "Trumau": {
 "name": "Andreas Kollross",
@@ -15166,14 +15054,6 @@
 "titel": "Vorderhornbach",
 "rev": "2026-06-11",
 "revid": 267858605
-},
-"Vordernberg": {
-"name": "Walter Hubner",
-"partei": "SPÖ",
-"wahljahr": 2025,
-"titel": "Vordernberg",
-"rev": "2026-09-08",
-"revid": 270329542
 },
 "Vorderstoder": {
 "name": "Gerhard Lindbichler",
@@ -15735,14 +15615,6 @@
 "rev": "2026-07-07",
 "revid": 268579162
 },
-"Weißenstein (Kärnten)": {
-"name": "Harald Haberle",
-"partei": "SPÖ",
-"wahljahr": 2021,
-"titel": "Weißenstein (Kärnten)",
-"rev": "2026-05-21",
-"revid": 267257614
-},
 "Weißkirchen an der Traun": {
 "name": "Patrick Krutzler",
 "partei": "SPÖ",
@@ -15830,14 +15702,6 @@
 "titel": "Werfenweng",
 "rev": "2026-10-17",
 "revid": 271407918
-},
-"Wernberg (Kärnten)": {
-"name": "Doris Liposchek",
-"partei": "SPÖ",
-"wahljahr": 2021,
-"titel": "Wernberg (Kärnten)",
-"rev": "2026-02-01",
-"revid": 263892188
 },
 "Werndorf": {
 "name": "Alexander Ernst",
@@ -16215,14 +16079,6 @@
 "rev": "2026-10-13",
 "revid": 271290855
 },
-"Wulkaprodersdorf": {
-"name": "Friedrich Zarits",
-"partei": "ÖVP",
-"wahljahr": 2022,
-"titel": "Wulkaprodersdorf",
-"rev": "2026-09-23",
-"revid": 270745063
-},
 "Wullersdorf": {
 "name": "Richard Hogl",
 "partei": "ÖVP",
@@ -16255,22 +16111,6 @@
 "rev": "2026-05-03",
 "revid": 266697310
 },
-"Wöllersdorf-Steinabrückl": {
-"name": "Florian Pfaffelmaier",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Wöllersdorf-Steinabrückl",
-"rev": "2026-10-30",
-"revid": 271762747
-},
-"Wörgl": {
-"name": "Michael Riedhart",
-"partei": "ÖVP",
-"wahljahr": 2022,
-"titel": "Wörgl",
-"rev": "2026-11-09",
-"revid": 272014741
-},
 "Wörschach": {
 "name": "Franz Lemmerer",
 "partei": "ÖVP",
@@ -16278,6 +16118,14 @@
 "titel": "Wörschach",
 "rev": "2026-11-15",
 "revid": 272197548
+},
+"Wörterberg": {
+"name": "Roland Gradwohl",
+"partei": "SPÖ",
+"wahljahr": 2022,
+"titel": "Wörterberg",
+"rev": "2026-11-29",
+"revid": 272599349
 },
 "Würflach": {
 "name": "Franz Woltron",
@@ -16583,156 +16431,308 @@
 "rev": "2026-08-25",
 "revid": 269960529
 },
-"Adnet": {
-"name": "Wolfgang Auer",
-"partei": "ÖVP",
-"wahljahr": 2024,
-"titel": "Adnet",
-"rev": "2026-11-29",
-"revid": 272592251
+"Absam": {
+"name": "Manfred Schafferer",
+"partei": "Bürgermeister Manfred Schafferer und Team – SPÖ und Parteiunabhängige",
+"wahljahr": 2022,
+"titel": "Absam",
+"rev": "2026-12-01",
+"revid": 272668065
 },
-"Alberschwende": {
-"name": "Klaus Sohm",
+"Altach": {
+"name": "Markus Giesinger",
 "partei": "ÖVP",
 "wahljahr": 2025,
-"titel": "Alberschwende",
-"rev": "2026-11-29",
-"revid": 272588554
-},
-"Allentsteig": {
-"name": "Georg Marksteiner",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Allentsteig",
-"rev": "2026-11-29",
-"revid": 272608569
+"titel": "Altach",
+"rev": "2026-12-01",
+"revid": 272673426
 },
 "Artstetten-Pöbring": {
 "name": "Karl Höfer",
 "partei": "ÖVP",
 "wahljahr": 2025,
 "titel": "Artstetten-Pöbring",
-"rev": "2026-11-29",
-"revid": 272610616
+"rev": "2026-12-01",
+"revid": 272648892
 },
-"Fresach": {
-"name": "Gerhard Altziebler",
-"partei": "FPÖ",
-"wahljahr": 2021,
-"titel": "Fresach",
-"rev": "2026-11-29",
-"revid": 272606707
-},
-"Fulpmes": {
-"name": "Johann Deutschmann",
-"partei": "",
-"wahljahr": 2022,
-"titel": "Fulpmes",
-"rev": "2026-11-29",
-"revid": 272601183
-},
-"Goldegg im Pongau": {
-"name": "Hannes Rainer",
-"partei": "ÖVP",
-"wahljahr": 2024,
-"titel": "Goldegg im Pongau",
-"rev": "2026-11-29",
-"revid": 272589495
-},
-"Güssing": {
-"name": "Robert Antoni",
-"partei": "SPÖ",
-"wahljahr": 2022,
-"titel": "Güssing",
-"rev": "2026-11-29",
-"revid": 272587843
-},
-"Haugschlag": {
-"name": "Franz Kuben",
+"Bruck an der Mur": {
+"name": "Susanne Kaltenegger",
 "partei": "ÖVP",
 "wahljahr": 2025,
-"titel": "Haugschlag",
-"rev": "2026-11-29",
-"revid": 272595069
+"titel": "Bruck an der Mur",
+"rev": "2026-11-30",
+"revid": 272638872
+},
+"Dellach (Gailtal)": {
+"name": "Johannes Lenzhofer",
+"partei": "ÖVP",
+"wahljahr": 2021,
+"titel": "Dellach (Gailtal)",
+"rev": "2026-11-30",
+"revid": 272637337
+},
+"Fußach": {
+"name": "Thomas Fitz",
+"partei": "Zukunft Fussach",
+"wahljahr": 2025,
+"titel": "Fußach",
+"rev": "2026-12-01",
+"revid": 272675376
+},
+"Gaißau": {
+"name": "Philip Schlegel",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Gaißau",
+"rev": "2026-11-30",
+"revid": 272632723
+},
+"Gitschtal": {
+"name": "Christian Müller",
+"partei": "FPÖ",
+"wahljahr": 2021,
+"titel": "Gitschtal",
+"rev": "2026-11-30",
+"revid": 272637614
+},
+"Gosau": {
+"name": "Markus Schmaranzer",
+"partei": "ÖVP",
+"wahljahr": 2021,
+"titel": "Gosau",
+"rev": "2026-12-01",
+"revid": 272664963
+},
+"Hermagor-Pressegger See": {
+"name": "Leopold Astner",
+"partei": "ÖVP",
+"wahljahr": 2021,
+"titel": "Hermagor-Pressegger See",
+"rev": "2026-11-30",
+"revid": 272637891
 },
 "Hohenthurn": {
 "name": "Michael Schnabl",
 "partei": "ÖVP",
 "wahljahr": 2021,
 "titel": "Hohenthurn",
-"rev": "2026-11-29",
-"revid": 272606948
+"rev": "2026-11-30",
+"revid": 272621357
+},
+"Hopfgarten in Defereggen": {
+"name": "Markus Tönig",
+"partei": "",
+"wahljahr": 2022,
+"titel": "Hopfgarten in Defereggen",
+"rev": "2026-12-01",
+"revid": 272645677
+},
+"Höchst (Vorarlberg)": {
+"name": "Stefan Übelhör",
+"partei": "GRÜNE",
+"wahljahr": 2025,
+"titel": "Höchst (Vorarlberg)",
+"rev": "2026-11-30",
+"revid": 272632725
+},
+"Kemeten": {
+"name": "Wolfgang Koller",
+"partei": "SPÖ",
+"wahljahr": 2022,
+"titel": "Kemeten",
+"rev": "2026-12-01",
+"revid": 272650121
 },
 "Kleinzell": {
 "name": "Hannes Gaupmann",
 "partei": "ÖVP",
 "wahljahr": 2025,
 "titel": "Kleinzell",
-"rev": "2026-11-29",
-"revid": 272602407
+"rev": "2026-11-30",
+"revid": 272626052
+},
+"Kobersdorf": {
+"name": "Andreas Tremmel",
+"partei": "SPÖ",
+"wahljahr": 2022,
+"titel": "Kobersdorf",
+"rev": "2026-11-30",
+"revid": 272637946
+},
+"Langenlois": {
+"name": "Harald Leopold",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Langenlois",
+"rev": "2026-12-01",
+"revid": 272672983
 },
 "Micheldorf in Oberösterreich": {
 "name": "Horst Hufnagl",
 "partei": "SPÖ",
 "wahljahr": 2021,
 "titel": "Micheldorf in Oberösterreich",
-"rev": "2026-11-29",
-"revid": 272600145
+"rev": "2026-12-01",
+"revid": 272664409
 },
 "Nötsch im Gailtal": {
 "name": "Alfred Altersberger",
 "partei": "ÖVP",
 "wahljahr": 2021,
 "titel": "Nötsch im Gailtal",
-"rev": "2026-11-29",
-"revid": 272607431
+"rev": "2026-11-30",
+"revid": 272638574
 },
-"Obernberg am Inn": {
-"name": "Martin Bruckbauer",
-"partei": "BOMB",
+"Paternion": {
+"name": "Manuel Müller",
+"partei": "SPÖ",
 "wahljahr": 2021,
-"titel": "Obernberg am Inn",
-"rev": "2026-11-29",
-"revid": 272604827
+"titel": "Paternion",
+"rev": "2026-12-01",
+"revid": 272671878
 },
-"Ollersdorf im Burgenland": {
-"name": "Maximilian Toth",
+"Premstätten": {
+"name": "Matthias Pokorn",
 "partei": "ÖVP",
-"wahljahr": 2022,
-"titel": "Ollersdorf im Burgenland",
-"rev": "2026-11-29",
-"revid": 272599314
+"wahljahr": 2020,
+"titel": "Premstätten",
+"rev": "2026-11-30",
+"revid": 272636992
 },
-"Prägraten am Großvenediger": {
-"name": "Gottfried Islitzer",
-"partei": "",
-"wahljahr": 2022,
-"titel": "Prägraten am Großvenediger",
-"rev": "2026-11-29",
-"revid": 272609554
+"Rosegg": {
+"name": "Franz Richau",
+"partei": "BGM",
+"wahljahr": 2021,
+"titel": "Rosegg",
+"rev": "2026-11-30",
+"revid": 272634854
 },
-"Radmer": {
-"name": "Klaus Gottsbacher",
+"Rottenmann": {
+"name": "Günter Gangl",
 "partei": "ÖVP",
 "wahljahr": 2025,
-"titel": "Radmer",
-"rev": "2026-11-29",
-"revid": 272597718
-},
-"St. Martin am Tennengebirge": {
-"name": "Johannes Schlager",
-"partei": "ÖVP",
-"wahljahr": 2024,
-"titel": "St. Martin am Tennengebirge",
+"titel": "Rottenmann",
 "rev": "2026-11-30",
-"revid": 272614689
+"revid": 272619779
 },
-"Wörterberg": {
-"name": "Roland Gradwohl",
+"Sankt Jakob im Rosental": {
+"name": "Guntram Perdacher",
 "partei": "SPÖ",
+"wahljahr": 2021,
+"titel": "Sankt Jakob im Rosental",
+"rev": "2026-11-30",
+"revid": 272635367
+},
+"Scheibbs": {
+"name": "David Pöcksteiner",
+"partei": "SPÖ",
+"wahljahr": 2025,
+"titel": "Scheibbs",
+"rev": "2026-11-30",
+"revid": 272631097
+},
+"St. Florian (Linz-Land)": {
+"name": "Bernd Schützeneder",
+"partei": "ÖVP",
+"wahljahr": 2021,
+"titel": "St. Florian (Linz-Land)",
+"rev": "2026-12-01",
+"revid": 272664435
+},
+"St. Johann am Walde": {
+"name": "Konrad Nagl",
+"partei": "ÖVP",
+"wahljahr": 2021,
+"titel": "St. Johann am Walde",
+"rev": "2026-11-30",
+"revid": 272634837
+},
+"Stockenboi": {
+"name": "Hans-Jörg Kerschbaumer",
+"partei": "FPÖ",
+"wahljahr": 2021,
+"titel": "Stockenboi",
+"rev": "2026-11-30",
+"revid": 272635922
+},
+"Tannheim (Tirol)": {
+"name": "Harald Kleiner",
+"partei": "Aktives Tannheim",
 "wahljahr": 2022,
-"titel": "Wörterberg",
-"rev": "2026-11-29",
-"revid": 272599349
+"titel": "Tannheim (Tirol)",
+"rev": "2026-11-30",
+"revid": 272621906
+},
+"Tieschen": {
+"name": "Martin Weber",
+"partei": "SPÖ",
+"wahljahr": 2025,
+"titel": "Tieschen",
+"rev": "2026-11-30",
+"revid": 272628183
+},
+"Treffen am Ossiacher See": {
+"name": "Christof Seymann",
+"partei": "SPÖ",
+"wahljahr": 2021,
+"titel": "Treffen am Ossiacher See",
+"rev": "2026-11-30",
+"revid": 272636291
+},
+"Trofaiach": {
+"name": "Mario Abl",
+"partei": "SPÖ",
+"wahljahr": 2025,
+"titel": "Trofaiach",
+"rev": "2026-11-30",
+"revid": 272639632
+},
+"Vordernberg": {
+"name": "Walter Hubner",
+"partei": "SPÖ",
+"wahljahr": 2025,
+"titel": "Vordernberg",
+"rev": "2026-11-30",
+"revid": 272639550
+},
+"Weißenstein (Kärnten)": {
+"name": "Harald Haberle",
+"partei": "SPÖ",
+"wahljahr": 2021,
+"titel": "Weißenstein (Kärnten)",
+"rev": "2026-11-30",
+"revid": 272636508
+},
+"Wernberg (Kärnten)": {
+"name": "Doris Liposchek",
+"partei": "SPÖ",
+"wahljahr": 2021,
+"titel": "Wernberg (Kärnten)",
+"rev": "2026-12-01",
+"revid": 272648748
+},
+"Wulkaprodersdorf": {
+"name": "Friedrich Zarits",
+"partei": "ÖVP",
+"wahljahr": 2022,
+"titel": "Wulkaprodersdorf",
+"rev": "2026-12-01",
+"revid": 272653720
+},
+"Wöllersdorf-Steinabrückl": {
+"name": "Florian Pfaffelmaier",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Wöllersdorf-Steinabrückl",
+"rev": "2026-11-30",
+"revid": 272629342
+},
+"Wörgl": {
+"name": "Michael Riedhart",
+"partei": "ÖVP",
+"wahljahr": 2022,
+"titel": "Wörgl",
+"rev": "2026-12-01",
+"revid": 272657042
 }
 }

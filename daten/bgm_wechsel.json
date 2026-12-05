@@ -2354,5 +2354,24 @@
   "erfasst": "2026-11-30",
   "datum": "2026-11-30",
   "datum_art": "im täglichen Abgleich erkannt"
+ },
+ {
+  "gkz": "41232",
+  "gemeinde": "Tumeltsham",
+  "land": "Oberösterreich",
+  "alt": {
+   "name": "Erwin Diermayr",
+   "partei": "ÖVP",
+   "gruppe": "ÖVP"
+  },
+  "neu": {
+   "name": "Martin Christian Dizili-Krautgartner",
+   "partei": "ÖVP",
+   "gruppe": "ÖVP"
+  },
+  "quelle": "Land Oberösterreich, amtliche Gemeindeliste (ooeGem.txt), Stand 05.12.2026",
+  "erfasst": "2026-12-05",
+  "datum": "2026-12-05",
+  "datum_art": "im täglichen Abgleich erkannt"
  }
 ]

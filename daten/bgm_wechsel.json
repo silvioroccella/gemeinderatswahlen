@@ -2373,5 +2373,24 @@
   "erfasst": "2026-12-05",
   "datum": "2026-12-05",
   "datum_art": "im täglichen Abgleich erkannt"
+ },
+ {
+  "gkz": "10313",
+  "gemeinde": "Sankt Margarethen im Burgenland",
+  "land": "Burgenland",
+  "alt": {
+   "name": "Eduard Scheuhammer",
+   "partei": "ÖVP",
+   "gruppe": "ÖVP"
+  },
+  "neu": {
+   "name": "Christian Schriefl",
+   "partei": "ÖVP",
+   "gruppe": "ÖVP"
+  },
+  "quelle": "Wikipedia, Artikel Sankt Margarethen im Burgenland (Revision vom 09.12.2026)",
+  "erfasst": "2026-12-09",
+  "datum": "2026-12-09",
+  "datum_art": "im täglichen Abgleich erkannt"
  }
 ]

@@ -2392,5 +2392,24 @@
   "erfasst": "2026-12-09",
   "datum": "2026-12-09",
   "datum_art": "im täglichen Abgleich erkannt"
+ },
+ {
+  "gkz": "10703",
+  "gemeinde": "Bruckneudorf",
+  "land": "Burgenland",
+  "alt": {
+   "name": "Gerhard Dreiszker",
+   "partei": "SPÖ",
+   "gruppe": "SPÖ"
+  },
+  "neu": {
+   "name": "Gerold Eder",
+   "partei": "SPÖ",
+   "gruppe": "SPÖ"
+  },
+  "quelle": "Wikipedia, Artikel Bruckneudorf (Revision vom 11.12.2026)",
+  "erfasst": "2026-12-11",
+  "datum": "2026-12-11",
+  "datum_art": "im täglichen Abgleich erkannt"
  }
 ]

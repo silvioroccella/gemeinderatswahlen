@@ -71,14 +71,6 @@
 "rev": "2026-09-20",
 "revid": 270635657
 },
-"Adnet": {
-"name": "Wolfgang Auer",
-"partei": "ÖVP",
-"wahljahr": 2024,
-"titel": "Adnet",
-"rev": "2026-12-05",
-"revid": 272788693
-},
 "Aflenz": {
 "name": "Hubert Lenger",
 "partei": "ÖVP",
@@ -1639,6 +1631,14 @@
 "rev": "2026-12-09",
 "revid": 272918213
 },
+"Bruckneudorf": {
+"name": "Gerold Eder",
+"partei": "SPÖ",
+"wahljahr": 2022,
+"titel": "Bruckneudorf",
+"rev": "2026-12-11",
+"revid": 272963258
+},
 "Brunn am Gebirge": {
 "name": "Andreas Linhart",
 "partei": "SPÖ",
@@ -2407,6 +2407,14 @@
 "rev": "2026-06-26",
 "revid": 268254070
 },
+"Ehrenhausen an der Weinstraße": {
+"name": "Johannes Zweytick",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Ehrenhausen an der Weinstraße",
+"rev": "2026-12-11",
+"revid": 272961431
+},
 "Ehrwald": {
 "name": "Markus Köck",
 "partei": "",
@@ -2414,6 +2422,14 @@
 "titel": "Ehrwald",
 "rev": "2026-07-10",
 "revid": 268654149
+},
+"Eibiswald": {
+"name": "Andreas Thürschweller",
+"partei": "SPÖ",
+"wahljahr": 2025,
+"titel": "Eibiswald",
+"rev": "2026-12-11",
+"revid": 272959131
 },
 "Eichenberg (Vorarlberg)": {
 "name": "Nico Flachsenberger",
@@ -3703,14 +3719,6 @@
 "rev": "2026-11-16",
 "revid": 272219870
 },
-"Gmunden": {
-"name": "Stefan Krapf",
-"partei": "ÖVP",
-"wahljahr": 2021,
-"titel": "Gmunden",
-"rev": "2026-12-10",
-"revid": 272934084
-},
 "Gmünd (Niederösterreich)": {
 "name": "Helga Rosenmayer",
 "partei": "ÖVP",
@@ -4534,6 +4542,14 @@
 "titel": "Güssing",
 "rev": "2026-12-08",
 "revid": 272870452
+},
+"Güttenbach": {
+"name": "Leo Radakovits",
+"partei": "ÖVP",
+"wahljahr": 2022,
+"titel": "Güttenbach",
+"rev": "2026-12-10",
+"revid": 272952117
 },
 "Haag (Niederösterreich)": {
 "name": "Lukas Michlmayr",
@@ -5671,14 +5687,6 @@
 "rev": "2026-11-04",
 "revid": 271874951
 },
-"Innsbruck": {
-"name": "Johannes Anzengruber",
-"partei": "JA – Jetzt Innsbruck",
-"wahljahr": 2024,
-"titel": "Innsbruck",
-"rev": "2026-11-27",
-"revid": 272545427
-},
 "Inzenhof (Burgenland)": {
 "name": "Jürgen Schabhüttl",
 "partei": "SPÖ",
@@ -5806,14 +5814,6 @@
 "titel": "Jeging",
 "rev": "2026-03-23",
 "revid": 265527251
-},
-"Jenbach": {
-"name": "Dietmar Wallner",
-"partei": "ÖVP",
-"wahljahr": 2022,
-"titel": "Jenbach",
-"rev": "2026-07-10",
-"revid": 268654188
 },
 "Jennersdorf": {
 "name": "Reinhard Deutsch",
@@ -6127,6 +6127,14 @@
 "rev": "2026-09-01",
 "revid": 270135899
 },
+"Kautzen": {
+"name": "Manfred Wühl",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Kautzen",
+"rev": "2026-12-11",
+"revid": 272973853
+},
 "Kefermarkt": {
 "name": "Herbert Brandstötter",
 "partei": "ÖVP",
@@ -6390,14 +6398,6 @@
 "titel": "Kittsee",
 "rev": "2026-10-06",
 "revid": 271088022
-},
-"Kitzbühel": {
-"name": "Klaus Winkler",
-"partei": "ÖVP",
-"wahljahr": 2022,
-"titel": "Kitzbühel",
-"rev": "2026-12-10",
-"revid": 272929441
 },
 "Kitzeck im Sausal": {
 "name": "Josef Fischer",
@@ -6839,6 +6839,14 @@
 "rev": "2026-11-08",
 "revid": 271996521
 },
+"Kumberg": {
+"name": "Franz Gruber",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Kumberg",
+"rev": "2026-12-11",
+"revid": 272958469
+},
 "Kundl": {
 "name": "Anton Hoflacher",
 "partei": "TEAM AH",
@@ -6846,14 +6854,6 @@
 "titel": "Kundl",
 "rev": "2026-10-14",
 "revid": 271343144
-},
-"Köflach": {
-"name": "Helmut Linhart",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Köflach",
-"rev": "2026-09-26",
-"revid": 270798945
 },
 "Königsbrunn am Wagram": {
 "name": "Franz Stöger",
@@ -7223,14 +7223,6 @@
 "rev": "2026-10-08",
 "revid": 271143615
 },
-"Lech (Vorarlberg)": {
-"name": "Gerhard Lucian",
-"partei": "",
-"wahljahr": 2020,
-"titel": "Lech (Vorarlberg)",
-"rev": "2026-12-08",
-"revid": 272857652
-},
 "Lechaschau": {
 "name": "Eva Wolf",
 "partei": "ABL",
@@ -7534,14 +7526,6 @@
 "titel": "Lingenau",
 "rev": "2026-10-16",
 "revid": 271391371
-},
-"Linz": {
-"name": "Dietmar Prammer",
-"partei": "SPÖ",
-"wahljahr": 2021,
-"titel": "Linz",
-"rev": "2026-11-15",
-"revid": 272174186
 },
 "Litschau": {
 "name": "Rainer Hirschmann",
@@ -8047,14 +8031,6 @@
 "rev": "2026-10-15",
 "revid": 271369838
 },
-"Marz": {
-"name": "Maria Zachs",
-"partei": "ÖVP",
-"wahljahr": 2022,
-"titel": "Marz",
-"rev": "2026-11-15",
-"revid": 272184361
-},
 "Matrei am Brenner": {
 "name": "Patrik Geir",
 "partei": "TEAM GEIR",
@@ -8094,14 +8070,6 @@
 "titel": "Mattsee",
 "rev": "2026-07-10",
 "revid": 268653700
-},
-"Matzen-Raggendorf": {
-"name": "Alfred Redlich",
-"partei": "SPÖ",
-"wahljahr": 2025,
-"titel": "Matzen-Raggendorf",
-"rev": "2026-06-03",
-"revid": 267643503
 },
 "Matzendorf-Hölles": {
 "name": "Franz Stiegler",
@@ -8366,6 +8334,14 @@
 "titel": "Mining",
 "rev": "2026-03-23",
 "revid": 265527402
+},
+"Mischendorf": {
+"name": "Martin Csebits",
+"partei": "ÖVP",
+"wahljahr": 2022,
+"titel": "Mischendorf",
+"rev": "2026-12-11",
+"revid": 272976786
 },
 "Mistelbach (Niederösterreich)": {
 "name": "Erich Stubenvoll",
@@ -9695,6 +9671,14 @@
 "rev": "2026-12-03",
 "revid": 272739764
 },
+"Oslip": {
+"name": "Margit Wennesz-Ehrlich",
+"partei": "ÖVP",
+"wahljahr": 2022,
+"titel": "Oslip",
+"rev": "2026-12-11",
+"revid": 272973721
+},
 "Ossiach": {
 "name": "Gernot Prinz",
 "partei": "FPÖ",
@@ -10271,6 +10255,14 @@
 "rev": "2026-10-15",
 "revid": 271367639
 },
+"Pitzenberg": {
+"name": "Franz Haghofer",
+"partei": "ÖVP",
+"wahljahr": 2021,
+"titel": "Pitzenberg",
+"rev": "2026-12-10",
+"revid": 272947754
+},
 "Plainfeld": {
 "name": "Wolfgang Ganzenhuber",
 "partei": "ÖVP",
@@ -10486,14 +10478,6 @@
 "titel": "Puch bei Weiz",
 "rev": "2026-03-28",
 "revid": 265681472
-},
-"Puchberg am Schneeberg": {
-"name": "Christian Dungl",
-"partei": "SPÖ",
-"wahljahr": 2025,
-"titel": "Puchberg am Schneeberg",
-"rev": "2026-08-01",
-"revid": 269264066
 },
 "Puchenau": {
 "name": "Friedrich Geyrhofer",
@@ -10846,6 +10830,14 @@
 "titel": "Ramsau (Niederösterreich)",
 "rev": "2026-06-06",
 "revid": 267728399
+},
+"Ramsau am Dachstein": {
+"name": "Hannes Uttinger",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Ramsau am Dachstein",
+"rev": "2026-12-11",
+"revid": 272957015
 },
 "Ramsau im Zillertal": {
 "name": "Friedrich Steiner",
@@ -11598,14 +11590,6 @@
 "titel": "Sallingberg",
 "rev": "2026-08-29",
 "revid": 270061426
-},
-"Salzburg": {
-"name": "Bernhard Auinger",
-"partei": "SPÖ",
-"wahljahr": 2024,
-"titel": "Salzburg",
-"rev": "2026-12-06",
-"revid": 272820088
 },
 "Sandl": {
 "name": "Gerhard Neunteufel",
@@ -12375,14 +12359,6 @@
 "rev": "2026-11-20",
 "revid": 272315063
 },
-"Schwanenstadt": {
-"name": "Doris Staudinger",
-"partei": "ÖVP",
-"wahljahr": 2021,
-"titel": "Schwanenstadt",
-"rev": "2026-08-08",
-"revid": 269496030
-},
 "Schwarzach (Vorarlberg)": {
 "name": "Thomas Schierle",
 "partei": "FÜR&nbsp;Schwarzach",
@@ -13071,14 +13047,6 @@
 "rev": "2026-06-09",
 "revid": 267817910
 },
-"St. Andrä-Wördern": {
-"name": "Susanna Kittinger",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "St. Andrä-Wördern",
-"rev": "2026-09-03",
-"revid": 270210187
-},
 "St. Anton am Arlberg": {
 "name": "Helmut Mall",
 "partei": "",
@@ -13295,14 +13263,6 @@
 "rev": "2026-01-26",
 "revid": 263705725
 },
-"St. Johann im Pongau": {
-"name": "Eveline Huber",
-"partei": "SPÖ",
-"wahljahr": 2024,
-"titel": "St. Johann im Pongau",
-"rev": "2026-08-30",
-"revid": 270105613
-},
 "St. Johann im Walde": {
 "name": "Franz Gollner",
 "partei": "Zukunft",
@@ -13422,14 +13382,6 @@
 "titel": "St. Marienkirchen an der Polsenz",
 "rev": "2026-04-26",
 "revid": 266510060
-},
-"St. Marienkirchen bei Schärding": {
-"name": "Bernhard Fischer",
-"partei": "ÖVP",
-"wahljahr": 2021,
-"titel": "St. Marienkirchen bei Schärding",
-"rev": "2026-11-13",
-"revid": 272120283
 },
 "St. Martin (Niederösterreich)": {
 "name": "Peter Höbarth",
@@ -14318,14 +14270,6 @@
 "titel": "Taiskirchen im Innkreis",
 "rev": "2026-04-21",
 "revid": 266385247
-},
-"Tamsweg": {
-"name": "Wolfgang Pfeifenberger",
-"partei": "ÖVP",
-"wahljahr": 2024,
-"titel": "Tamsweg",
-"rev": "2026-11-11",
-"revid": 272084219
 },
 "Tannheim (Tirol)": {
 "name": "Harald Kleiner",
@@ -15815,14 +15759,6 @@
 "rev": "2026-11-11",
 "revid": 272084734
 },
-"Wels (Stadt)": {
-"name": "Andreas Rabl",
-"partei": "FPÖ",
-"wahljahr": 2021,
-"titel": "Wels (Stadt)",
-"rev": "2026-12-03",
-"revid": 272740042
-},
 "Wendling": {
 "name": "Christian Perndorfer",
 "partei": "ÖVP",
@@ -15935,14 +15871,6 @@
 "rev": "2026-03-30",
 "revid": 265734608
 },
-"Wien": {
-"name": "",
-"partei": "",
-"wahljahr": null,
-"titel": "Wien",
-"rev": "2026-11-26",
-"revid": 272511094
-},
 "Wiener Neudorf": {
 "name": "Herbert Janschka",
 "partei": "ÖVP",
@@ -15950,14 +15878,6 @@
 "titel": "Wiener Neudorf",
 "rev": "2026-10-31",
 "revid": 271786658
-},
-"Wiener Neustadt": {
-"name": "Klaus Schneeberger",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Wiener Neustadt",
-"rev": "2026-11-14",
-"revid": 272156076
 },
 "Wienerwald (Gemeinde)": {
 "name": "Michael Krischke",
@@ -16006,14 +15926,6 @@
 "titel": "Wiesfleck",
 "rev": "2026-11-02",
 "revid": 271830932
-},
-"Wiesing": {
-"name": "Stefan Schiestl",
-"partei": "Unabhängige Wiesinger Liste",
-"wahljahr": 2022,
-"titel": "Wiesing",
-"rev": "2026-05-14",
-"revid": 267061960
 },
 "Wiesmath": {
 "name": "Erich Rasner",
@@ -16174,6 +16086,14 @@
 "titel": "Winzendorf-Muthmannsdorf",
 "rev": "2026-11-07",
 "revid": 271970715
+},
+"Wippenham": {
+"name": "Roswitha Schachinger",
+"partei": "SPÖ",
+"wahljahr": 2021,
+"titel": "Wippenham",
+"rev": "2026-12-11",
+"revid": 272975248
 },
 "Wolfau": {
 "name": "Walter Pfeiffer",
@@ -16631,108 +16551,188 @@
 "rev": "2026-08-25",
 "revid": 269960529
 },
+"Adnet": {
+"name": "Wolfgang Auer",
+"partei": "ÖVP",
+"wahljahr": 2024,
+"titel": "Adnet",
+"rev": "2026-12-12",
+"revid": 272993216
+},
 "Bregenz": {
 "name": "Michael Ritsch",
 "partei": "SPÖ",
 "wahljahr": 2025,
 "titel": "Bregenz",
-"rev": "2026-12-10",
-"revid": 272946870
+"rev": "2026-12-12",
+"revid": 272984705
 },
-"Bruckneudorf": {
-"name": "Gerold Eder",
-"partei": "SPÖ",
-"wahljahr": 2022,
-"titel": "Bruckneudorf",
-"rev": "2026-12-11",
-"revid": 272963258
-},
-"Ehrenhausen an der Weinstraße": {
-"name": "Johannes Zweytick",
+"Gmunden": {
+"name": "Stefan Krapf",
 "partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Ehrenhausen an der Weinstraße",
-"rev": "2026-12-11",
-"revid": 272961431
+"wahljahr": 2021,
+"titel": "Gmunden",
+"rev": "2026-12-12",
+"revid": 272984453
 },
-"Eibiswald": {
-"name": "Andreas Thürschweller",
-"partei": "SPÖ",
-"wahljahr": 2025,
-"titel": "Eibiswald",
-"rev": "2026-12-11",
-"revid": 272959131
+"Innsbruck": {
+"name": "Johannes Anzengruber",
+"partei": "JA – Jetzt Innsbruck",
+"wahljahr": 2024,
+"titel": "Innsbruck",
+"rev": "2026-12-12",
+"revid": 272990295
 },
-"Güttenbach": {
-"name": "Leo Radakovits",
+"Jenbach": {
+"name": "Dietmar Wallner",
 "partei": "ÖVP",
 "wahljahr": 2022,
-"titel": "Güttenbach",
-"rev": "2026-12-10",
-"revid": 272952117
+"titel": "Jenbach",
+"rev": "2026-12-12",
+"revid": 272987161
 },
-"Kautzen": {
-"name": "Manfred Wühl",
+"Kitzbühel": {
+"name": "Klaus Winkler",
+"partei": "ÖVP",
+"wahljahr": 2022,
+"titel": "Kitzbühel",
+"rev": "2026-12-12",
+"revid": 272981482
+},
+"Köflach": {
+"name": "Helmut Linhart",
 "partei": "ÖVP",
 "wahljahr": 2025,
-"titel": "Kautzen",
-"rev": "2026-12-11",
-"revid": 272973853
-},
-"Kumberg": {
-"name": "Franz Gruber",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Kumberg",
-"rev": "2026-12-11",
-"revid": 272958469
+"titel": "Köflach",
+"rev": "2026-12-12",
+"revid": 272982187
 },
 "Langau": {
 "name": "Daniel Mayerhofer",
 "partei": "ÖVP",
 "wahljahr": 2025,
 "titel": "Langau",
-"rev": "2026-12-10",
-"revid": 272947597
+"rev": "2026-12-12",
+"revid": 272985215
 },
-"Mischendorf": {
-"name": "Martin Csebits",
-"partei": "ÖVP",
-"wahljahr": 2022,
-"titel": "Mischendorf",
-"rev": "2026-12-11",
-"revid": 272976786
+"Lech (Vorarlberg)": {
+"name": "Gerhard Lucian",
+"partei": "",
+"wahljahr": 2020,
+"titel": "Lech (Vorarlberg)",
+"rev": "2026-12-12",
+"revid": 272982119
 },
-"Oslip": {
-"name": "Margit Wennesz-Ehrlich",
-"partei": "ÖVP",
-"wahljahr": 2022,
-"titel": "Oslip",
-"rev": "2026-12-11",
-"revid": 272973721
-},
-"Pitzenberg": {
-"name": "Franz Haghofer",
-"partei": "ÖVP",
-"wahljahr": 2021,
-"titel": "Pitzenberg",
-"rev": "2026-12-10",
-"revid": 272947754
-},
-"Ramsau am Dachstein": {
-"name": "Hannes Uttinger",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Ramsau am Dachstein",
-"rev": "2026-12-11",
-"revid": 272957015
-},
-"Wippenham": {
-"name": "Roswitha Schachinger",
+"Linz": {
+"name": "Dietmar Prammer",
 "partei": "SPÖ",
 "wahljahr": 2021,
-"titel": "Wippenham",
+"titel": "Linz",
+"rev": "2026-12-12",
+"revid": 272990027
+},
+"Marz": {
+"name": "Maria Zachs",
+"partei": "ÖVP",
+"wahljahr": 2022,
+"titel": "Marz",
+"rev": "2026-12-12",
+"revid": 272985068
+},
+"Matzen-Raggendorf": {
+"name": "Alfred Redlich",
+"partei": "SPÖ",
+"wahljahr": 2025,
+"titel": "Matzen-Raggendorf",
+"rev": "2026-12-12",
+"revid": 272992980
+},
+"Puchberg am Schneeberg": {
+"name": "Christian Dungl",
+"partei": "SPÖ",
+"wahljahr": 2025,
+"titel": "Puchberg am Schneeberg",
+"rev": "2026-12-12",
+"revid": 272997242
+},
+"Salzburg": {
+"name": "Bernhard Auinger",
+"partei": "SPÖ",
+"wahljahr": 2024,
+"titel": "Salzburg",
+"rev": "2026-12-12",
+"revid": 272990124
+},
+"Schwanenstadt": {
+"name": "Doris Staudinger",
+"partei": "ÖVP",
+"wahljahr": 2021,
+"titel": "Schwanenstadt",
 "rev": "2026-12-11",
-"revid": 272975248
+"revid": 272978185
+},
+"St. Andrä-Wördern": {
+"name": "Susanna Kittinger",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "St. Andrä-Wördern",
+"rev": "2026-12-12",
+"revid": 272999692
+},
+"St. Johann im Pongau": {
+"name": "Eveline Huber",
+"partei": "SPÖ",
+"wahljahr": 2024,
+"titel": "St. Johann im Pongau",
+"rev": "2026-12-12",
+"revid": 272982460
+},
+"St. Marienkirchen bei Schärding": {
+"name": "Bernhard Fischer",
+"partei": "ÖVP",
+"wahljahr": 2021,
+"titel": "St. Marienkirchen bei Schärding",
+"rev": "2026-12-12",
+"revid": 272987031
+},
+"Tamsweg": {
+"name": "Wolfgang Pfeifenberger",
+"partei": "ÖVP",
+"wahljahr": 2024,
+"titel": "Tamsweg",
+"rev": "2026-12-12",
+"revid": 272982118
+},
+"Wels (Stadt)": {
+"name": "Andreas Rabl",
+"partei": "FPÖ",
+"wahljahr": 2021,
+"titel": "Wels (Stadt)",
+"rev": "2026-12-11",
+"revid": 272979552
+},
+"Wien": {
+"name": "",
+"partei": "",
+"wahljahr": null,
+"titel": "Wien",
+"rev": "2026-12-12",
+"revid": 272994286
+},
+"Wiener Neustadt": {
+"name": "Klaus Schneeberger",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Wiener Neustadt",
+"rev": "2026-12-12",
+"revid": 272986938
+},
+"Wiesing": {
+"name": "Stefan Schiestl",
+"partei": "Unabhängige Wiesinger Liste",
+"wahljahr": 2022,
+"titel": "Wiesing",
+"rev": "2026-12-12",
+"revid": 272996413
 }
 }

@@ -2411,5 +2411,24 @@
   "erfasst": "2026-12-11",
   "datum": "2026-12-11",
   "datum_art": "im täglichen Abgleich erkannt"
+ },
+ {
+  "gkz": "40710",
+  "gemeinde": "Kirchham",
+  "land": "Oberösterreich",
+  "alt": {
+   "name": "Ingo Dörflinger",
+   "partei": "ÖVP",
+   "gruppe": "ÖVP"
+  },
+  "neu": {
+   "name": "Christian Brunner",
+   "partei": "ÖVP",
+   "gruppe": "ÖVP"
+  },
+  "quelle": "Land Oberösterreich, amtliche Gemeindeliste (ooeGem.txt), Stand 16.12.2026",
+  "erfasst": "2026-12-16",
+  "datum": "2026-12-16",
+  "datum_art": "im täglichen Abgleich erkannt"
  }
 ]

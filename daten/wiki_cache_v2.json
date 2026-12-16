@@ -951,14 +951,6 @@
 "rev": "2026-12-13",
 "revid": 273007713
 },
-"Bad Goisern am Hallstättersee": {
-"name": "Leopold Schilcher",
-"partei": "SPÖ",
-"wahljahr": 2021,
-"titel": "Bad Goisern am Hallstättersee",
-"rev": "2026-07-10",
-"revid": 268654017
-},
 "Bad Großpertholz": {
 "name": "Manfred Grill",
 "partei": "SPÖ",
@@ -1431,14 +1423,6 @@
 "rev": "2026-03-21",
 "revid": 265471324
 },
-"Bludenz": {
-"name": "Simon Tschann",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Bludenz",
-"rev": "2026-12-09",
-"revid": 272898583
-},
 "Bludesch": {
 "name": "Martin Konzet",
 "partei": "",
@@ -1639,21 +1623,13 @@
 "rev": "2026-05-10",
 "revid": 266955241
 },
-"Bruck an der Mur": {
-"name": "Susanne Kaltenegger",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Bruck an der Mur",
-"rev": "2026-12-09",
-"revid": 272918213
-},
-"Brunn am Gebirge": {
-"name": "Andreas Linhart",
+"Bruckneudorf": {
+"name": "Gerold Eder",
 "partei": "SPÖ",
-"wahljahr": 2025,
-"titel": "Brunn am Gebirge",
-"rev": "2026-08-22",
-"revid": 269897661
+"wahljahr": 2022,
+"titel": "Bruckneudorf",
+"rev": "2026-12-15",
+"revid": 273080377
 },
 "Brunn an der Wild": {
 "name": "Harald Frank",
@@ -2054,6 +2030,14 @@
 "titel": "Drasenhofen",
 "rev": "2026-09-30",
 "revid": 270897503
+},
+"Draßburg": {
+"name": "Christoph Haider",
+"partei": "SPÖ",
+"wahljahr": 2022,
+"titel": "Draßburg",
+"rev": "2026-12-15",
+"revid": 273084346
 },
 "Draßmarkt": {
 "name": "Anton Wiedenhofer",
@@ -3103,6 +3087,14 @@
 "rev": "2026-04-26",
 "revid": 266511426
 },
+"Frankenau-Unterpullendorf": {
+"name": "Paul Fercsak",
+"partei": "SPÖ",
+"wahljahr": 2022,
+"titel": "Frankenau-Unterpullendorf",
+"rev": "2026-12-15",
+"revid": 273084379
+},
 "Frankenburg am Hausruck": {
 "name": "Norbert Weber",
 "partei": "ÖVP",
@@ -3646,14 +3638,6 @@
 "titel": "Gilgenberg am Weilhart",
 "rev": "2026-06-14",
 "revid": 267932785
-},
-"Gitschtal": {
-"name": "Christian Müller",
-"partei": "FPÖ",
-"wahljahr": 2021,
-"titel": "Gitschtal",
-"rev": "2026-11-30",
-"revid": 272637614
 },
 "Glanegg": {
 "name": "Arnold Pacher",
@@ -4679,14 +4663,6 @@
 "rev": "2026-05-14",
 "revid": 267061708
 },
-"Halbenrain": {
-"name": "Raphael Scheucher",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Halbenrain",
-"rev": "2026-08-26",
-"revid": 269997257
-},
 "Halbturn": {
 "name": "Markus Ulram",
 "partei": "ÖVP",
@@ -4694,6 +4670,14 @@
 "titel": "Halbturn",
 "rev": "2026-12-13",
 "revid": 273026753
+},
+"Hall in Tirol": {
+"name": "Christian Margreiter",
+"partei": "FÜR HALL",
+"wahljahr": 2022,
+"titel": "Hall in Tirol",
+"rev": "2026-12-14",
+"revid": 273063144
 },
 "Hallein": {
 "name": "Alexander Stangassinger",
@@ -5311,6 +5295,14 @@
 "rev": "2026-08-21",
 "revid": 269870927
 },
+"Hofstetten-Grünau": {
+"name": "Arthur Rasch",
+"partei": "ÖVP",
+"wahljahr": 2020,
+"titel": "Hofstetten-Grünau",
+"rev": "2026-12-15",
+"revid": 273084273
+},
 "Hofstätten an der Raab": {
 "name": "Werner Höfler",
 "partei": "ÖVP",
@@ -5478,6 +5470,14 @@
 "titel": "Horitschon",
 "rev": "2026-10-09",
 "revid": 271189835
+},
+"Horn (Niederösterreich)": {
+"name": "Gerhard Lentschig",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Horn (Niederösterreich)",
+"rev": "2026-12-15",
+"revid": 273068870
 },
 "Hornstein (Burgenland)": {
 "name": "Christoph Wolf",
@@ -6415,6 +6415,14 @@
 "rev": "2026-10-02",
 "revid": 270963439
 },
+"Klagenfurt am Wörthersee": {
+"name": "Christian Scheider",
+"partei": "FSP",
+"wahljahr": 2021,
+"titel": "Klagenfurt am Wörthersee",
+"rev": "2026-12-14",
+"revid": 273061543
+},
 "Klam": {
 "name": "Johannes Achleitner",
 "partei": "ÖVP",
@@ -6495,6 +6503,14 @@
 "rev": "2026-11-06",
 "revid": 271940134
 },
+"Kleinzell": {
+"name": "Hannes Gaupmann",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Kleinzell",
+"rev": "2026-12-15",
+"revid": 273079900
+},
 "Kleinzell im Mühlkreis": {
 "name": "Klaus Falkinger",
 "partei": "ÖVP",
@@ -6559,14 +6575,6 @@
 "rev": "2026-11-30",
 "revid": 272637946
 },
-"Koblach": {
-"name": "Gerd Hölzl",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Koblach",
-"rev": "2026-06-30",
-"revid": 268368511
-},
 "Kohfidisch": {
 "name": "Norbert Sulyok",
 "partei": "ÖVPuL",
@@ -6614,6 +6622,14 @@
 "titel": "Koppl",
 "rev": "2026-11-27",
 "revid": 272545395
+},
+"Korneuburg": {
+"name": "Christian Gepp",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Korneuburg",
+"rev": "2026-12-15",
+"revid": 273089728
 },
 "Kottes-Purk": {
 "name": "Josef Zottl",
@@ -7223,14 +7239,6 @@
 "rev": "2026-12-12",
 "revid": 272982119
 },
-"Lechaschau": {
-"name": "Eva Wolf",
-"partei": "ABL",
-"wahljahr": 2022,
-"titel": "Lechaschau",
-"rev": "2026-05-14",
-"revid": 267059039
-},
 "Leiben": {
 "name": "Gerlinde Schwarz",
 "partei": "SPÖ",
@@ -7351,14 +7359,6 @@
 "rev": "2026-12-03",
 "revid": 272732631
 },
-"Leonding": {
-"name": "Sabine Naderer-Jelinek",
-"partei": "SPÖ",
-"wahljahr": 2021,
-"titel": "Leonding",
-"rev": "2026-04-17",
-"revid": 266258281
-},
 "Leopoldschlag": {
 "name": "Anita Gstöttenmayr",
 "partei": "ÖVP",
@@ -7406,6 +7406,14 @@
 "titel": "Lessach",
 "rev": "2026-03-27",
 "revid": 265627089
+},
+"Leutasch": {
+"name": "Georgios Chrysochoidis",
+"partei": "",
+"wahljahr": 2022,
+"titel": "Leutasch",
+"rev": "2026-12-15",
+"revid": 273078380
 },
 "Leutschach an der Weinstraße": {
 "name": "Erich Plasch",
@@ -8471,6 +8479,22 @@
 "rev": "2026-09-11",
 "revid": 270409796
 },
+"Moosburg (Kärnten)": {
+"name": "Herbert Gaggl",
+"partei": "ÖVP",
+"wahljahr": 2021,
+"titel": "Moosburg (Kärnten)",
+"rev": "2026-12-15",
+"revid": 273089993
+},
+"Moosdorf": {
+"name": "Jürgen Haas",
+"partei": "SPÖ",
+"wahljahr": 2021,
+"titel": "Moosdorf",
+"rev": "2026-12-15",
+"revid": 273082922
+},
 "Mooskirchen": {
 "name": "Peter Fließer",
 "partei": "ÖVP",
@@ -8566,6 +8590,14 @@
 "titel": "Mäder",
 "rev": "2026-08-05",
 "revid": 269399119
+},
+"Mödling": {
+"name": "Silvia Drechsler",
+"partei": "SPÖ",
+"wahljahr": 2025,
+"titel": "Mödling",
+"rev": "2026-12-15",
+"revid": 273089385
 },
 "Möggers": {
 "name": "Lukas Greussing",
@@ -8902,6 +8934,14 @@
 "titel": "Neudörfl",
 "rev": "2026-09-29",
 "revid": 270888557
+},
+"Neufeld an der Leitha": {
+"name": "Michael Lampel",
+"partei": "SPÖ",
+"wahljahr": 2022,
+"titel": "Neufeld an der Leitha",
+"rev": "2026-12-15",
+"revid": 273084618
 },
 "Neufelden": {
 "name": "Peter Johannes Rachinger",
@@ -11615,6 +11655,14 @@
 "rev": "2026-06-07",
 "revid": 267764778
 },
+"Sankt Anna am Aigen": {
+"name": "Andrea Pock",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Sankt Anna am Aigen",
+"rev": "2026-12-15",
+"revid": 273089709
+},
 "Sankt Barbara im Mürztal": {
 "name": "Arno Russ",
 "partei": "ÖVP",
@@ -13159,14 +13207,6 @@
 "rev": "2026-06-05",
 "revid": 267716604
 },
-"St. Georgen am Ybbsfelde": {
-"name": "Christoph Haselsteiner",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "St. Georgen am Ybbsfelde",
-"rev": "2026-10-05",
-"revid": 271081870
-},
 "St. Georgen an der Gusen": {
 "name": "Andreas Derntl",
 "partei": "ÖVP",
@@ -13663,6 +13703,14 @@
 "rev": "2026-03-23",
 "revid": 265527521
 },
+"St. Veit im Mühlkreis": {
+"name": "Johann Gattringer",
+"partei": "ÖVP",
+"wahljahr": 2021,
+"titel": "St. Veit im Mühlkreis",
+"rev": "2026-12-15",
+"revid": 273065905
+},
 "St. Veit in Defereggen": {
 "name": "Vitus Monitzer",
 "partei": "Gemeinsam für unser St. Veit",
@@ -13959,14 +14007,6 @@
 "rev": "2026-11-27",
 "revid": 272543404
 },
-"Steyr": {
-"name": "Markus Vogl",
-"partei": "SPÖ",
-"wahljahr": 2021,
-"titel": "Steyr",
-"rev": "2026-12-13",
-"revid": 273030800
-},
 "Steyregg": {
 "name": "Gerhard Hintringer",
 "partei": "SPÖ",
@@ -14174,6 +14214,14 @@
 "titel": "Stubenberg (Steiermark)",
 "rev": "2026-09-12",
 "revid": 270434588
+},
+"Stuhlfelden": {
+"name": "Josef Voithofer",
+"partei": "ÖVP",
+"wahljahr": 2024,
+"titel": "Stuhlfelden",
+"rev": "2026-12-15",
+"revid": 273078752
 },
 "Stumm (Tirol)": {
 "name": "Franz Kolb",
@@ -15447,6 +15495,14 @@
 "rev": "2026-10-06",
 "revid": 271104250
 },
+"Wals-Siezenheim": {
+"name": "Andreas Hasenöhrl",
+"partei": "ÖVP",
+"wahljahr": 2024,
+"titel": "Wals-Siezenheim",
+"rev": "2026-12-14",
+"revid": 273060739
+},
 "Wang (Niederösterreich)": {
 "name": "Franz Sonnleitner",
 "partei": "ÖVP",
@@ -15767,6 +15823,14 @@
 "rev": "2026-11-11",
 "revid": 272084734
 },
+"Wels (Stadt)": {
+"name": "Andreas Rabl",
+"partei": "FPÖ",
+"wahljahr": 2021,
+"titel": "Wels (Stadt)",
+"rev": "2026-12-15",
+"revid": 273071798
+},
 "Wendling": {
 "name": "Christian Perndorfer",
 "partei": "ÖVP",
@@ -15862,6 +15926,14 @@
 "titel": "Wettmannstätten",
 "rev": "2026-08-26",
 "revid": 270001015
+},
+"Weyer (Oberösterreich)": {
+"name": "Leopold Buchriegler",
+"partei": "SPÖ",
+"wahljahr": 2021,
+"titel": "Weyer (Oberösterreich)",
+"rev": "2026-12-15",
+"revid": 273065501
 },
 "Weyregg am Attersee": {
 "name": "Michael Josef Stur",
@@ -16575,164 +16647,92 @@
 "rev": "2026-08-25",
 "revid": 269960529
 },
-"Bruckneudorf": {
-"name": "Gerold Eder",
-"partei": "SPÖ",
-"wahljahr": 2022,
-"titel": "Bruckneudorf",
-"rev": "2026-12-15",
-"revid": 273080377
-},
-"Draßburg": {
-"name": "Christoph Haider",
-"partei": "SPÖ",
-"wahljahr": 2022,
-"titel": "Draßburg",
-"rev": "2026-12-15",
-"revid": 273084346
-},
-"Frankenau-Unterpullendorf": {
-"name": "Paul Fercsak",
-"partei": "SPÖ",
-"wahljahr": 2022,
-"titel": "Frankenau-Unterpullendorf",
-"rev": "2026-12-15",
-"revid": 273084379
-},
-"Hall in Tirol": {
-"name": "Christian Margreiter",
-"partei": "FÜR HALL",
-"wahljahr": 2022,
-"titel": "Hall in Tirol",
-"rev": "2026-12-14",
-"revid": 273063144
-},
-"Hofstetten-Grünau": {
-"name": "Arthur Rasch",
-"partei": "ÖVP",
-"wahljahr": 2020,
-"titel": "Hofstetten-Grünau",
-"rev": "2026-12-15",
-"revid": 273084273
-},
-"Horn (Niederösterreich)": {
-"name": "Gerhard Lentschig",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Horn (Niederösterreich)",
-"rev": "2026-12-15",
-"revid": 273068870
-},
-"Klagenfurt am Wörthersee": {
-"name": "Christian Scheider",
-"partei": "FSP",
-"wahljahr": 2021,
-"titel": "Klagenfurt am Wörthersee",
-"rev": "2026-12-14",
-"revid": 273061543
-},
-"Kleinzell": {
-"name": "Hannes Gaupmann",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Kleinzell",
-"rev": "2026-12-15",
-"revid": 273079900
-},
-"Korneuburg": {
-"name": "Christian Gepp",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Korneuburg",
-"rev": "2026-12-15",
-"revid": 273089728
-},
-"Leutasch": {
-"name": "Georgios Chrysochoidis",
-"partei": "",
-"wahljahr": 2022,
-"titel": "Leutasch",
-"rev": "2026-12-15",
-"revid": 273078380
-},
-"Moosburg (Kärnten)": {
-"name": "Herbert Gaggl",
-"partei": "ÖVP",
-"wahljahr": 2021,
-"titel": "Moosburg (Kärnten)",
-"rev": "2026-12-15",
-"revid": 273089993
-},
-"Moosdorf": {
-"name": "Jürgen Haas",
+"Bad Goisern am Hallstättersee": {
+"name": "Leopold Schilcher",
 "partei": "SPÖ",
 "wahljahr": 2021,
-"titel": "Moosdorf",
-"rev": "2026-12-15",
-"revid": 273082922
+"titel": "Bad Goisern am Hallstättersee",
+"rev": "2026-12-16",
+"revid": 273102530
 },
-"Mödling": {
-"name": "Silvia Drechsler",
-"partei": "SPÖ",
-"wahljahr": 2025,
-"titel": "Mödling",
-"rev": "2026-12-15",
-"revid": 273089385
-},
-"Neufeld an der Leitha": {
-"name": "Michael Lampel",
-"partei": "SPÖ",
-"wahljahr": 2022,
-"titel": "Neufeld an der Leitha",
-"rev": "2026-12-15",
-"revid": 273084618
-},
-"Sankt Anna am Aigen": {
-"name": "Andrea Pock",
+"Bludenz": {
+"name": "Simon Tschann",
 "partei": "ÖVP",
 "wahljahr": 2025,
-"titel": "Sankt Anna am Aigen",
-"rev": "2026-12-15",
-"revid": 273089709
+"titel": "Bludenz",
+"rev": "2026-12-16",
+"revid": 273093024
 },
-"St. Veit im Mühlkreis": {
-"name": "Johann Gattringer",
+"Bruck an der Mur": {
+"name": "Susanne Kaltenegger",
 "partei": "ÖVP",
-"wahljahr": 2021,
-"titel": "St. Veit im Mühlkreis",
-"rev": "2026-12-15",
-"revid": 273065905
+"wahljahr": 2025,
+"titel": "Bruck an der Mur",
+"rev": "2026-12-16",
+"revid": 273097230
 },
-"Stuhlfelden": {
-"name": "Josef Voithofer",
-"partei": "ÖVP",
-"wahljahr": 2024,
-"titel": "Stuhlfelden",
-"rev": "2026-12-15",
-"revid": 273078752
+"Brunn am Gebirge": {
+"name": "Andreas Linhart",
+"partei": "SPÖ",
+"wahljahr": 2025,
+"titel": "Brunn am Gebirge",
+"rev": "2026-12-16",
+"revid": 273105162
 },
-"Wals-Siezenheim": {
-"name": "Andreas Hasenöhrl",
-"partei": "ÖVP",
-"wahljahr": 2024,
-"titel": "Wals-Siezenheim",
-"rev": "2026-12-14",
-"revid": 273060739
-},
-"Wels (Stadt)": {
-"name": "Andreas Rabl",
+"Gitschtal": {
+"name": "Christian Müller",
 "partei": "FPÖ",
 "wahljahr": 2021,
-"titel": "Wels (Stadt)",
-"rev": "2026-12-15",
-"revid": 273071798
+"titel": "Gitschtal",
+"rev": "2026-12-16",
+"revid": 273092040
 },
-"Weyer (Oberösterreich)": {
-"name": "Leopold Buchriegler",
+"Halbenrain": {
+"name": "Raphael Scheucher",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Halbenrain",
+"rev": "2026-12-16",
+"revid": 273101576
+},
+"Koblach": {
+"name": "Gerd Hölzl",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Koblach",
+"rev": "2026-12-16",
+"revid": 273095361
+},
+"Lechaschau": {
+"name": "Eva Wolf",
+"partei": "ABL",
+"wahljahr": 2022,
+"titel": "Lechaschau",
+"rev": "2026-12-16",
+"revid": 273105030
+},
+"Leonding": {
+"name": "Sabine Naderer-Jelinek",
 "partei": "SPÖ",
 "wahljahr": 2021,
-"titel": "Weyer (Oberösterreich)",
-"rev": "2026-12-15",
-"revid": 273065501
+"titel": "Leonding",
+"rev": "2026-12-16",
+"revid": 273104841
+},
+"St. Georgen am Ybbsfelde": {
+"name": "Christoph Haselsteiner",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "St. Georgen am Ybbsfelde",
+"rev": "2026-12-16",
+"revid": 273102212
+},
+"Steyr": {
+"name": "Markus Vogl",
+"partei": "SPÖ",
+"wahljahr": 2021,
+"titel": "Steyr",
+"rev": "2026-12-16",
+"revid": 273097041
 }
 }

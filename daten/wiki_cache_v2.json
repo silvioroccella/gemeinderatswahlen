@@ -351,14 +351,6 @@
 "rev": "2026-03-23",
 "revid": 265527184
 },
-"Althofen": {
-"name": "Walter Zemrosser",
-"partei": "LFA – Liste für Alle [ÖVP-Liste]",
-"wahljahr": 2021,
-"titel": "Althofen",
-"rev": "2026-10-18",
-"revid": 271438455
-},
 "Altlengbach": {
 "name": "Michael Göschelbauer",
 "partei": "ÖVP",
@@ -951,6 +943,14 @@
 "rev": "2026-12-13",
 "revid": 273007713
 },
+"Bad Goisern am Hallstättersee": {
+"name": "Leopold Schilcher",
+"partei": "SPÖ",
+"wahljahr": 2021,
+"titel": "Bad Goisern am Hallstättersee",
+"rev": "2026-12-16",
+"revid": 273102530
+},
 "Bad Großpertholz": {
 "name": "Manfred Grill",
 "partei": "SPÖ",
@@ -1423,6 +1423,14 @@
 "rev": "2026-03-21",
 "revid": 265471324
 },
+"Bludenz": {
+"name": "Simon Tschann",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Bludenz",
+"rev": "2026-12-16",
+"revid": 273093024
+},
 "Bludesch": {
 "name": "Martin Konzet",
 "partei": "",
@@ -1623,13 +1631,21 @@
 "rev": "2026-05-10",
 "revid": 266955241
 },
-"Bruckneudorf": {
-"name": "Gerold Eder",
+"Bruck an der Mur": {
+"name": "Susanne Kaltenegger",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Bruck an der Mur",
+"rev": "2026-12-16",
+"revid": 273097230
+},
+"Brunn am Gebirge": {
+"name": "Andreas Linhart",
 "partei": "SPÖ",
-"wahljahr": 2022,
-"titel": "Bruckneudorf",
-"rev": "2026-12-15",
-"revid": 273080377
+"wahljahr": 2025,
+"titel": "Brunn am Gebirge",
+"rev": "2026-12-16",
+"revid": 273105162
 },
 "Brunn an der Wild": {
 "name": "Harald Frank",
@@ -2295,14 +2311,6 @@
 "rev": "2026-11-17",
 "revid": 272243554
 },
-"Edlitz": {
-"name": "Thomas Ernst",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Edlitz",
-"rev": "2026-05-21",
-"revid": 267261201
-},
 "Edt bei Lambach": {
 "name": "Alexander Bäck",
 "partei": "ÖVP",
@@ -2726,14 +2734,6 @@
 "titel": "Faggen",
 "rev": "2026-09-15",
 "revid": 270490511
-},
-"Faistenau": {
-"name": "Gerald Klaushofer",
-"partei": "ÖVP",
-"wahljahr": 2024,
-"titel": "Faistenau",
-"rev": "2026-11-15",
-"revid": 272171306
 },
 "Falkenstein (Niederösterreich)": {
 "name": "Christoph Schüller",
@@ -3639,6 +3639,14 @@
 "rev": "2026-06-14",
 "revid": 267932785
 },
+"Gitschtal": {
+"name": "Christian Müller",
+"partei": "FPÖ",
+"wahljahr": 2021,
+"titel": "Gitschtal",
+"rev": "2026-12-16",
+"revid": 273092040
+},
 "Glanegg": {
 "name": "Arnold Pacher",
 "partei": "SPÖ",
@@ -4095,14 +4103,6 @@
 "rev": "2026-04-28",
 "revid": 266571300
 },
-"Großgmain": {
-"name": "Martin Panzer",
-"partei": "ÖVP",
-"wahljahr": 2024,
-"titel": "Großgmain",
-"rev": "2026-03-22",
-"revid": 265504674
-},
 "Großgöttfritz": {
 "name": "Franz Wagesreither",
 "partei": "ÖVP",
@@ -4270,14 +4270,6 @@
 "titel": "Gröbming",
 "rev": "2026-12-03",
 "revid": 272729278
-},
-"Grödig": {
-"name": "Herbert Schober",
-"partei": "VPuPF",
-"wahljahr": 2024,
-"titel": "Grödig",
-"rev": "2026-03-22",
-"revid": 265504659
 },
 "Grünau im Almtal": {
 "name": "Klaus Kramesberger",
@@ -4662,6 +4654,14 @@
 "titel": "Hainzenberg",
 "rev": "2026-05-14",
 "revid": 267061708
+},
+"Halbenrain": {
+"name": "Raphael Scheucher",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Halbenrain",
+"rev": "2026-12-16",
+"revid": 273101576
 },
 "Halbturn": {
 "name": "Markus Ulram",
@@ -6575,6 +6575,14 @@
 "rev": "2026-11-30",
 "revid": 272637946
 },
+"Koblach": {
+"name": "Gerd Hölzl",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Koblach",
+"rev": "2026-12-16",
+"revid": 273095361
+},
 "Kohfidisch": {
 "name": "Norbert Sulyok",
 "partei": "ÖVPuL",
@@ -6590,14 +6598,6 @@
 "titel": "Kollerschlag",
 "rev": "2026-09-01",
 "revid": 270139429
-},
-"Kolsass": {
-"name": "Klaus Lindner",
-"partei": "Gemeinschaftsliste für Kolsass, Team BGM",
-"wahljahr": 2022,
-"titel": "Kolsass",
-"rev": "2026-12-07",
-"revid": 272847961
 },
 "Kolsassberg": {
 "name": "Alfred Oberdanner",
@@ -7239,6 +7239,14 @@
 "rev": "2026-12-12",
 "revid": 272982119
 },
+"Lechaschau": {
+"name": "Eva Wolf",
+"partei": "ABL",
+"wahljahr": 2022,
+"titel": "Lechaschau",
+"rev": "2026-12-16",
+"revid": 273105030
+},
 "Leiben": {
 "name": "Gerlinde Schwarz",
 "partei": "SPÖ",
@@ -7359,6 +7367,14 @@
 "rev": "2026-12-03",
 "revid": 272732631
 },
+"Leonding": {
+"name": "Sabine Naderer-Jelinek",
+"partei": "SPÖ",
+"wahljahr": 2021,
+"titel": "Leonding",
+"rev": "2026-12-16",
+"revid": 273104841
+},
 "Leopoldschlag": {
 "name": "Anita Gstöttenmayr",
 "partei": "ÖVP",
@@ -7478,14 +7494,6 @@
 "titel": "Liebenfels",
 "rev": "2026-11-19",
 "revid": 272297714
-},
-"Lieboch": {
-"name": "Stefan Helmreich",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Lieboch",
-"rev": "2026-02-15",
-"revid": 264316759
 },
 "Lienz": {
 "name": "Elisabeth Blanik",
@@ -9615,14 +9623,6 @@
 "rev": "2026-04-12",
 "revid": 266102444
 },
-"Oetz": {
-"name": "Hansjörg Falkner",
-"partei": "TEAMOETZ; ÖVP",
-"wahljahr": 2022,
-"titel": "Oetz",
-"rev": "2026-09-12",
-"revid": 270414948
-},
 "Offenhausen (Oberösterreich)": {
 "name": "Martina Schmuckermayer",
 "partei": "ÖVP",
@@ -10502,14 +10502,6 @@
 "titel": "Puch bei Weiz",
 "rev": "2026-03-28",
 "revid": 265681472
-},
-"Puchberg am Schneeberg": {
-"name": "Christian Dungl",
-"partei": "SPÖ",
-"wahljahr": 2025,
-"titel": "Puchberg am Schneeberg",
-"rev": "2026-12-12",
-"revid": 272997242
 },
 "Puchenau": {
 "name": "Friedrich Geyrhofer",
@@ -12679,14 +12671,6 @@
 "rev": "2026-12-06",
 "revid": 272796746
 },
-"Seefeld in Tirol": {
-"name": "Andrea Neuner",
-"partei": "Seefeld bewegen",
-"wahljahr": 2024,
-"titel": "Seefeld in Tirol",
-"rev": "2026-10-26",
-"revid": 271659045
-},
 "Seefeld-Kadolz": {
 "name": "Peter Frühberger",
 "partei": "SPÖ",
@@ -14007,6 +13991,14 @@
 "rev": "2026-11-27",
 "revid": 272543404
 },
+"Steyr": {
+"name": "Markus Vogl",
+"partei": "SPÖ",
+"wahljahr": 2021,
+"titel": "Steyr",
+"rev": "2026-12-16",
+"revid": 273097041
+},
 "Steyregg": {
 "name": "Gerhard Hintringer",
 "partei": "SPÖ",
@@ -14022,14 +14014,6 @@
 "titel": "Stinatz",
 "rev": "2026-11-19",
 "revid": 272306175
-},
-"Stiwoll": {
-"name": "Alfred Brettenthaler",
-"partei": "ÖVP",
-"wahljahr": 2020,
-"titel": "Stiwoll",
-"rev": "2026-06-08",
-"revid": 267769495
 },
 "Stockenboi": {
 "name": "Hans-Jörg Kerschbaumer",
@@ -14950,14 +14934,6 @@
 "titel": "Unterfrauenhaid",
 "rev": "2026-10-27",
 "revid": 271674262
-},
-"Unterkohlstätten": {
-"name": "Hannes Lackner",
-"partei": "SPÖ",
-"wahljahr": 2022,
-"titel": "Unterkohlstätten",
-"rev": "2026-11-02",
-"revid": 271829523
 },
 "Unterlamm": {
 "name": "Robert Hammer",
@@ -16647,77 +16623,93 @@
 "rev": "2026-08-25",
 "revid": 269960529
 },
-"Bad Goisern am Hallstättersee": {
-"name": "Leopold Schilcher",
-"partei": "SPÖ",
+"Althofen": {
+"name": "Walter Zemrosser",
+"partei": "LFA – Liste für Alle [ÖVP-Liste]",
 "wahljahr": 2021,
-"titel": "Bad Goisern am Hallstättersee",
-"rev": "2026-12-16",
-"revid": 273102530
+"titel": "Althofen",
+"rev": "2026-12-17",
+"revid": 273121492
 },
-"Bludenz": {
-"name": "Simon Tschann",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Bludenz",
-"rev": "2026-12-16",
-"revid": 273093024
-},
-"Bruck an der Mur": {
-"name": "Susanne Kaltenegger",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Bruck an der Mur",
-"rev": "2026-12-16",
-"revid": 273097230
-},
-"Brunn am Gebirge": {
-"name": "Andreas Linhart",
+"Bruckneudorf": {
+"name": "Gerold Eder",
 "partei": "SPÖ",
-"wahljahr": 2025,
-"titel": "Brunn am Gebirge",
-"rev": "2026-12-16",
-"revid": 273105162
-},
-"Gitschtal": {
-"name": "Christian Müller",
-"partei": "FPÖ",
-"wahljahr": 2021,
-"titel": "Gitschtal",
-"rev": "2026-12-16",
-"revid": 273092040
-},
-"Halbenrain": {
-"name": "Raphael Scheucher",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Halbenrain",
-"rev": "2026-12-16",
-"revid": 273101576
-},
-"Koblach": {
-"name": "Gerd Hölzl",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Koblach",
-"rev": "2026-12-16",
-"revid": 273095361
-},
-"Lechaschau": {
-"name": "Eva Wolf",
-"partei": "ABL",
 "wahljahr": 2022,
-"titel": "Lechaschau",
-"rev": "2026-12-16",
-"revid": 273105030
+"titel": "Bruckneudorf",
+"rev": "2026-12-17",
+"revid": 273116396
 },
-"Leonding": {
-"name": "Sabine Naderer-Jelinek",
-"partei": "SPÖ",
-"wahljahr": 2021,
-"titel": "Leonding",
+"Edlitz": {
+"name": "Thomas Ernst",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Edlitz",
 "rev": "2026-12-16",
-"revid": 273104841
+"revid": 273113260
+},
+"Faistenau": {
+"name": "Gerald Klaushofer",
+"partei": "ÖVP",
+"wahljahr": 2024,
+"titel": "Faistenau",
+"rev": "2026-12-17",
+"revid": 273121307
+},
+"Großgmain": {
+"name": "Martin Panzer",
+"partei": "ÖVP",
+"wahljahr": 2024,
+"titel": "Großgmain",
+"rev": "2026-12-16",
+"revid": 273112353
+},
+"Grödig": {
+"name": "Herbert Schober",
+"partei": "VPuPF",
+"wahljahr": 2024,
+"titel": "Grödig",
+"rev": "2026-12-16",
+"revid": 273113416
+},
+"Kolsass": {
+"name": "Klaus Lindner",
+"partei": "Gemeinschaftsliste für Kolsass, Team BGM",
+"wahljahr": 2022,
+"titel": "Kolsass",
+"rev": "2026-12-16",
+"revid": 273108280
+},
+"Lieboch": {
+"name": "Stefan Helmreich",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Lieboch",
+"rev": "2026-12-16",
+"revid": 273113255
+},
+"Oetz": {
+"name": "Hansjörg Falkner",
+"partei": "TEAMOETZ; ÖVP",
+"wahljahr": 2022,
+"titel": "Oetz",
+"rev": "2026-12-17",
+"revid": 273123714
+},
+"Puchberg am Schneeberg": {
+"name": "Christian Dungl",
+"partei": "SPÖ",
+"wahljahr": 2025,
+"titel": "Puchberg am Schneeberg",
+"rev": "2026-12-16",
+"revid": 273113268
+},
+"Seefeld in Tirol": {
+"name": "Andrea Neuner",
+"partei": "Seefeld bewegen",
+"wahljahr": 2024,
+"titel": "Seefeld in Tirol",
+"rev": "2026-12-16",
+"revid": 273113267
 },
 "St. Georgen am Ybbsfelde": {
 "name": "Christoph Haselsteiner",
@@ -16725,14 +16717,22 @@
 "wahljahr": 2025,
 "titel": "St. Georgen am Ybbsfelde",
 "rev": "2026-12-16",
-"revid": 273102212
+"revid": 273112117
 },
-"Steyr": {
-"name": "Markus Vogl",
-"partei": "SPÖ",
-"wahljahr": 2021,
-"titel": "Steyr",
+"Stiwoll": {
+"name": "Alfred Brettenthaler",
+"partei": "ÖVP",
+"wahljahr": 2020,
+"titel": "Stiwoll",
 "rev": "2026-12-16",
-"revid": 273097041
+"revid": 273113265
+},
+"Unterkohlstätten": {
+"name": "Hannes Lackner",
+"partei": "SPÖ",
+"wahljahr": 2022,
+"titel": "Unterkohlstätten",
+"rev": "2026-12-16",
+"revid": 273112784
 }
 }

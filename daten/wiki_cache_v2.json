@@ -119,14 +119,6 @@
 "rev": "2026-04-26",
 "revid": 266510127
 },
-"Aigen im Ennstal": {
-"name": "Thomas Klingler",
-"partei": "ÖVP",
-"wahljahr": 2020,
-"titel": "Aigen im Ennstal",
-"rev": "2026-12-14",
-"revid": 273055286
-},
 "Aigen-Schlägl": {
 "name": "Johannes Großruck",
 "partei": "ÖVP",
@@ -350,6 +342,14 @@
 "titel": "Altheim (Oberösterreich)",
 "rev": "2026-03-23",
 "revid": 265527184
+},
+"Althofen": {
+"name": "Walter Zemrosser",
+"partei": "LFA – Liste für Alle [ÖVP-Liste]",
+"wahljahr": 2021,
+"titel": "Althofen",
+"rev": "2026-12-17",
+"revid": 273121492
 },
 "Altlengbach": {
 "name": "Michael Göschelbauer",
@@ -1143,14 +1143,6 @@
 "rev": "2026-07-11",
 "revid": 268710314
 },
-"Baden (Niederösterreich)": {
-"name": "Carmen Jeitler-Cincelli",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Baden (Niederösterreich)",
-"rev": "2026-12-10",
-"revid": 272938175
-},
 "Badersdorf": {
 "name": "Daniel Ziniel",
 "partei": "ÖVP",
@@ -1582,14 +1574,6 @@
 "titel": "Breitenwang",
 "rev": "2026-05-14",
 "revid": 267058688
-},
-"Brixen im Thale": {
-"name": "Andreas Brugger",
-"partei": "ÖVP",
-"wahljahr": 2022,
-"titel": "Brixen im Thale",
-"rev": "2026-12-14",
-"revid": 273039767
 },
 "Brixlegg": {
 "name": "Rudolf Puecher",
@@ -2310,6 +2294,14 @@
 "titel": "Edlbach",
 "rev": "2026-11-17",
 "revid": 272243554
+},
+"Edlitz": {
+"name": "Thomas Ernst",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Edlitz",
+"rev": "2026-12-16",
+"revid": 273113260
 },
 "Edt bei Lambach": {
 "name": "Alexander Bäck",
@@ -3103,14 +3095,6 @@
 "rev": "2026-10-11",
 "revid": 271257505
 },
-"Frankenfels": {
-"name": "Herbert Winter",
-"partei": "ÖVP",
-"wahljahr": 2020,
-"titel": "Frankenfels",
-"rev": "2026-12-03",
-"revid": 272728572
-},
 "Frankenmarkt": {
 "name": "Peter Zieher",
 "partei": "ÖVP",
@@ -3743,14 +3727,6 @@
 "rev": "2026-08-24",
 "revid": 269929774
 },
-"Gnas": {
-"name": "Gerhard Meixner",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Gnas",
-"rev": "2026-08-26",
-"revid": 269997240
-},
 "Gnesau": {
 "name": "Erich Stampfer",
 "partei": "ÖVP",
@@ -4071,14 +4047,6 @@
 "rev": "2026-10-18",
 "revid": 271439092
 },
-"Großarl": {
-"name": "Johann Ganitzer",
-"partei": "SPÖ",
-"wahljahr": 2024,
-"titel": "Großarl",
-"rev": "2026-08-30",
-"revid": 270105159
-},
 "Großdietmanns": {
 "name": "Erhart Weißenböck",
 "partei": "ÖVP",
@@ -4102,6 +4070,14 @@
 "titel": "Großengersdorf",
 "rev": "2026-04-28",
 "revid": 266571300
+},
+"Großgmain": {
+"name": "Martin Panzer",
+"partei": "ÖVP",
+"wahljahr": 2024,
+"titel": "Großgmain",
+"rev": "2026-12-16",
+"revid": 273112353
 },
 "Großgöttfritz": {
 "name": "Franz Wagesreither",
@@ -4270,6 +4246,14 @@
 "titel": "Gröbming",
 "rev": "2026-12-03",
 "revid": 272729278
+},
+"Grödig": {
+"name": "Herbert Schober",
+"partei": "VPuPF",
+"wahljahr": 2024,
+"titel": "Grödig",
+"rev": "2026-12-16",
+"revid": 273113416
 },
 "Grünau im Almtal": {
 "name": "Klaus Kramesberger",
@@ -5663,14 +5647,6 @@
 "rev": "2026-11-04",
 "revid": 271874951
 },
-"Innsbruck": {
-"name": "Johannes Anzengruber",
-"partei": "JA – Jetzt Innsbruck",
-"wahljahr": 2024,
-"titel": "Innsbruck",
-"rev": "2026-12-14",
-"revid": 273042555
-},
 "Inzenhof (Burgenland)": {
 "name": "Jürgen Schabhüttl",
 "partei": "SPÖ",
@@ -6599,6 +6575,14 @@
 "rev": "2026-09-01",
 "revid": 270139429
 },
+"Kolsass": {
+"name": "Klaus Lindner",
+"partei": "Gemeinschaftsliste für Kolsass, Team BGM",
+"wahljahr": 2022,
+"titel": "Kolsass",
+"rev": "2026-12-16",
+"revid": 273108280
+},
 "Kolsassberg": {
 "name": "Alfred Oberdanner",
 "partei": "LISTE BGM",
@@ -7335,14 +7319,6 @@
 "rev": "2026-10-24",
 "revid": 271594280
 },
-"Leoben": {
-"name": "Kurt Wallner",
-"partei": "SPÖ",
-"wahljahr": 2025,
-"titel": "Leoben",
-"rev": "2026-12-04",
-"revid": 272753233
-},
 "Leobendorf (Niederösterreich)": {
 "name": "Magdalena Batoha",
 "partei": "ÖVP",
@@ -7494,6 +7470,14 @@
 "titel": "Liebenfels",
 "rev": "2026-11-19",
 "revid": 272297714
+},
+"Lieboch": {
+"name": "Stefan Helmreich",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Lieboch",
+"rev": "2026-12-16",
+"revid": 273113255
 },
 "Lienz": {
 "name": "Elisabeth Blanik",
@@ -9703,14 +9687,6 @@
 "rev": "2026-12-11",
 "revid": 272973721
 },
-"Ossiach": {
-"name": "Gernot Prinz",
-"partei": "FPÖ",
-"wahljahr": 2021,
-"titel": "Ossiach",
-"rev": "2026-11-27",
-"revid": 272536424
-},
 "Ostermiething": {
 "name": "Gerhard Holzner",
 "partei": "ÖVP",
@@ -9863,14 +9839,6 @@
 "rev": "2026-12-01",
 "revid": 272671878
 },
-"Patsch (Tirol)": {
-"name": "Andreas Danler",
-"partei": "Bürgermeisterliste Patsch",
-"wahljahr": 2022,
-"titel": "Patsch (Tirol)",
-"rev": "2025-12-14",
-"revid": 262404170
-},
 "Pattigham": {
 "name": "Johann Urwanisch",
 "partei": "ÖVP",
@@ -9918,14 +9886,6 @@
 "titel": "Pennewang",
 "rev": "2026-04-26",
 "revid": 266510277
-},
-"Perchtoldsdorf": {
-"name": "Andrea Kö",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Perchtoldsdorf",
-"rev": "2026-12-08",
-"revid": 272866359
 },
 "Perg": {
 "name": "Anton Froschauer",
@@ -10502,6 +10462,14 @@
 "titel": "Puch bei Weiz",
 "rev": "2026-03-28",
 "revid": 265681472
+},
+"Puchberg am Schneeberg": {
+"name": "Christian Dungl",
+"partei": "SPÖ",
+"wahljahr": 2025,
+"titel": "Puchberg am Schneeberg",
+"rev": "2026-12-16",
+"revid": 273113268
 },
 "Puchenau": {
 "name": "Friedrich Geyrhofer",
@@ -12671,6 +12639,14 @@
 "rev": "2026-12-06",
 "revid": 272796746
 },
+"Seefeld in Tirol": {
+"name": "Andrea Neuner",
+"partei": "Seefeld bewegen",
+"wahljahr": 2024,
+"titel": "Seefeld in Tirol",
+"rev": "2026-12-16",
+"revid": 273113267
+},
 "Seefeld-Kadolz": {
 "name": "Peter Frühberger",
 "partei": "SPÖ",
@@ -13190,6 +13166,14 @@
 "titel": "St. Georgen am Walde",
 "rev": "2026-06-05",
 "revid": 267716604
+},
+"St. Georgen am Ybbsfelde": {
+"name": "Christoph Haselsteiner",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "St. Georgen am Ybbsfelde",
+"rev": "2026-12-16",
+"revid": 273112117
 },
 "St. Georgen an der Gusen": {
 "name": "Andreas Derntl",
@@ -14015,6 +13999,14 @@
 "rev": "2026-11-19",
 "revid": 272306175
 },
+"Stiwoll": {
+"name": "Alfred Brettenthaler",
+"partei": "ÖVP",
+"wahljahr": 2020,
+"titel": "Stiwoll",
+"rev": "2026-12-16",
+"revid": 273113265
+},
 "Stockenboi": {
 "name": "Hans-Jörg Kerschbaumer",
 "partei": "FPÖ",
@@ -14078,14 +14070,6 @@
 "titel": "Strass im Zillertal",
 "rev": "2026-05-14",
 "revid": 267061871
-},
-"Strassen (Tirol)": {
-"name": "Franz Webhofer",
-"partei": "Gemeinschaftsliste Strassen",
-"wahljahr": 2022,
-"titel": "Strassen (Tirol)",
-"rev": "2026-05-14",
-"revid": 267065056
 },
 "Strasshof an der Nordbahn": {
 "name": "Ludwig Deltl",
@@ -14934,6 +14918,14 @@
 "titel": "Unterfrauenhaid",
 "rev": "2026-10-27",
 "revid": 271674262
+},
+"Unterkohlstätten": {
+"name": "Hannes Lackner",
+"partei": "SPÖ",
+"wahljahr": 2022,
+"titel": "Unterkohlstätten",
+"rev": "2026-12-16",
+"revid": 273112784
 },
 "Unterlamm": {
 "name": "Robert Hammer",
@@ -16623,13 +16615,29 @@
 "rev": "2026-08-25",
 "revid": 269960529
 },
-"Althofen": {
-"name": "Walter Zemrosser",
-"partei": "LFA – Liste für Alle [ÖVP-Liste]",
-"wahljahr": 2021,
-"titel": "Althofen",
+"Aigen im Ennstal": {
+"name": "Thomas Klingler",
+"partei": "ÖVP",
+"wahljahr": 2020,
+"titel": "Aigen im Ennstal",
+"rev": "2026-12-18",
+"revid": 273152160
+},
+"Baden (Niederösterreich)": {
+"name": "Carmen Jeitler-Cincelli",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Baden (Niederösterreich)",
 "rev": "2026-12-17",
-"revid": 273121492
+"revid": 273143477
+},
+"Brixen im Thale": {
+"name": "Andreas Brugger",
+"partei": "ÖVP",
+"wahljahr": 2022,
+"titel": "Brixen im Thale",
+"rev": "2026-12-18",
+"revid": 273148127
 },
 "Bruckneudorf": {
 "name": "Gerold Eder",
@@ -16637,102 +16645,94 @@
 "wahljahr": 2022,
 "titel": "Bruckneudorf",
 "rev": "2026-12-17",
-"revid": 273116396
-},
-"Edlitz": {
-"name": "Thomas Ernst",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Edlitz",
-"rev": "2026-12-16",
-"revid": 273113260
+"revid": 273126919
 },
 "Faistenau": {
 "name": "Gerald Klaushofer",
 "partei": "ÖVP",
 "wahljahr": 2024,
 "titel": "Faistenau",
-"rev": "2026-12-17",
-"revid": 273121307
+"rev": "2026-12-18",
+"revid": 273150842
 },
-"Großgmain": {
-"name": "Martin Panzer",
+"Frankenfels": {
+"name": "Herbert Winter",
 "partei": "ÖVP",
-"wahljahr": 2024,
-"titel": "Großgmain",
-"rev": "2026-12-16",
-"revid": 273112353
+"wahljahr": 2020,
+"titel": "Frankenfels",
+"rev": "2026-12-17",
+"revid": 273126081
 },
-"Grödig": {
-"name": "Herbert Schober",
-"partei": "VPuPF",
-"wahljahr": 2024,
-"titel": "Grödig",
-"rev": "2026-12-16",
-"revid": 273113416
-},
-"Kolsass": {
-"name": "Klaus Lindner",
-"partei": "Gemeinschaftsliste für Kolsass, Team BGM",
-"wahljahr": 2022,
-"titel": "Kolsass",
-"rev": "2026-12-16",
-"revid": 273108280
-},
-"Lieboch": {
-"name": "Stefan Helmreich",
+"Gnas": {
+"name": "Gerhard Meixner",
 "partei": "ÖVP",
 "wahljahr": 2025,
-"titel": "Lieboch",
-"rev": "2026-12-16",
-"revid": 273113255
+"titel": "Gnas",
+"rev": "2026-12-17",
+"revid": 273141904
+},
+"Großarl": {
+"name": "Johann Ganitzer",
+"partei": "SPÖ",
+"wahljahr": 2024,
+"titel": "Großarl",
+"rev": "2026-12-17",
+"revid": 273126984
+},
+"Innsbruck": {
+"name": "Johannes Anzengruber",
+"partei": "JA – Jetzt Innsbruck",
+"wahljahr": 2024,
+"titel": "Innsbruck",
+"rev": "2026-12-17",
+"revid": 273143145
+},
+"Leoben": {
+"name": "Kurt Wallner",
+"partei": "SPÖ",
+"wahljahr": 2025,
+"titel": "Leoben",
+"rev": "2026-12-17",
+"revid": 273142125
 },
 "Oetz": {
 "name": "Hansjörg Falkner",
 "partei": "TEAMOETZ; ÖVP",
 "wahljahr": 2022,
 "titel": "Oetz",
+"rev": "2026-12-18",
+"revid": 273150862
+},
+"Ossiach": {
+"name": "Gernot Prinz",
+"partei": "FPÖ",
+"wahljahr": 2021,
+"titel": "Ossiach",
 "rev": "2026-12-17",
-"revid": 273123714
+"revid": 273138105
 },
-"Puchberg am Schneeberg": {
-"name": "Christian Dungl",
-"partei": "SPÖ",
-"wahljahr": 2025,
-"titel": "Puchberg am Schneeberg",
-"rev": "2026-12-16",
-"revid": 273113268
-},
-"Seefeld in Tirol": {
-"name": "Andrea Neuner",
-"partei": "Seefeld bewegen",
-"wahljahr": 2024,
-"titel": "Seefeld in Tirol",
-"rev": "2026-12-16",
-"revid": 273113267
-},
-"St. Georgen am Ybbsfelde": {
-"name": "Christoph Haselsteiner",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "St. Georgen am Ybbsfelde",
-"rev": "2026-12-16",
-"revid": 273112117
-},
-"Stiwoll": {
-"name": "Alfred Brettenthaler",
-"partei": "ÖVP",
-"wahljahr": 2020,
-"titel": "Stiwoll",
-"rev": "2026-12-16",
-"revid": 273113265
-},
-"Unterkohlstätten": {
-"name": "Hannes Lackner",
-"partei": "SPÖ",
+"Patsch (Tirol)": {
+"name": "Andreas Danler",
+"partei": "Bürgermeisterliste Patsch",
 "wahljahr": 2022,
-"titel": "Unterkohlstätten",
-"rev": "2026-12-16",
-"revid": 273112784
+"titel": "Patsch (Tirol)",
+"rev": "2026-12-17",
+"revid": 273143503
+},
+"Perchtoldsdorf": {
+"name": "Andrea Kö",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Perchtoldsdorf",
+"rev": "2026-12-17",
+"revid": 273127940
+},
+"Strassen (Tirol)": {
+"name": "Franz Webhofer",
+"partei": "Gemeinschaftsliste Strassen",
+"wahljahr": 2022,
+"titel": "Strassen (Tirol)",
+"rev": "2026-12-17",
+"revid": 273139205
 }
 }

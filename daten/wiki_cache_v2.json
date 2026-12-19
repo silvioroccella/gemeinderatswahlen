@@ -119,6 +119,14 @@
 "rev": "2026-04-26",
 "revid": 266510127
 },
+"Aigen im Ennstal": {
+"name": "Thomas Klingler",
+"partei": "ÖVP",
+"wahljahr": 2020,
+"titel": "Aigen im Ennstal",
+"rev": "2026-12-18",
+"revid": 273152160
+},
 "Aigen-Schlägl": {
 "name": "Johannes Großruck",
 "partei": "ÖVP",
@@ -1143,6 +1151,14 @@
 "rev": "2026-07-11",
 "revid": 268710314
 },
+"Baden (Niederösterreich)": {
+"name": "Carmen Jeitler-Cincelli",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Baden (Niederösterreich)",
+"rev": "2026-12-17",
+"revid": 273143477
+},
 "Badersdorf": {
 "name": "Daniel Ziniel",
 "partei": "ÖVP",
@@ -1575,13 +1591,13 @@
 "rev": "2026-05-14",
 "revid": 267058688
 },
-"Brixlegg": {
-"name": "Rudolf Puecher",
+"Brixen im Thale": {
+"name": "Andreas Brugger",
 "partei": "ÖVP",
 "wahljahr": 2022,
-"titel": "Brixlegg",
-"rev": "2026-12-05",
-"revid": 272780861
+"titel": "Brixen im Thale",
+"rev": "2026-12-18",
+"revid": 273148127
 },
 "Bromberg (Niederösterreich)": {
 "name": "Josef Schrammel",
@@ -3095,6 +3111,14 @@
 "rev": "2026-10-11",
 "revid": 271257505
 },
+"Frankenfels": {
+"name": "Herbert Winter",
+"partei": "ÖVP",
+"wahljahr": 2020,
+"titel": "Frankenfels",
+"rev": "2026-12-17",
+"revid": 273126081
+},
 "Frankenmarkt": {
 "name": "Peter Zieher",
 "partei": "ÖVP",
@@ -3727,6 +3751,14 @@
 "rev": "2026-08-24",
 "revid": 269929774
 },
+"Gnas": {
+"name": "Gerhard Meixner",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Gnas",
+"rev": "2026-12-17",
+"revid": 273141904
+},
 "Gnesau": {
 "name": "Erich Stampfer",
 "partei": "ÖVP",
@@ -4046,6 +4078,14 @@
 "titel": "Groß-Siegharts",
 "rev": "2026-10-18",
 "revid": 271439092
+},
+"Großarl": {
+"name": "Johann Ganitzer",
+"partei": "SPÖ",
+"wahljahr": 2024,
+"titel": "Großarl",
+"rev": "2026-12-17",
+"revid": 273126984
 },
 "Großdietmanns": {
 "name": "Erhart Weißenböck",
@@ -5647,6 +5687,14 @@
 "rev": "2026-11-04",
 "revid": 271874951
 },
+"Innsbruck": {
+"name": "Johannes Anzengruber",
+"partei": "JA – Jetzt Innsbruck",
+"wahljahr": 2024,
+"titel": "Innsbruck",
+"rev": "2026-12-17",
+"revid": 273143145
+},
 "Inzenhof (Burgenland)": {
 "name": "Jürgen Schabhüttl",
 "partei": "SPÖ",
@@ -6639,14 +6687,6 @@
 "rev": "2026-08-28",
 "revid": 270036650
 },
-"Kramsach": {
-"name": "Andreas Gang",
-"partei": "BLK",
-"wahljahr": 2022,
-"titel": "Kramsach",
-"rev": "2026-05-14",
-"revid": 267063304
-},
 "Kraubath an der Mur": {
 "name": "Erich Ofner",
 "partei": "ÖVP",
@@ -6663,14 +6703,6 @@
 "rev": "2026-11-20",
 "revid": 272313885
 },
-"Krems in Kärnten": {
-"name": "Gottfried Kogler",
-"partei": "ÖVP",
-"wahljahr": 2021,
-"titel": "Krems in Kärnten",
-"rev": "2026-12-05",
-"revid": 272786363
-},
 "Kremsmünster": {
 "name": "Dagmar Fetz-Lugmayr",
 "partei": "ÖVP",
@@ -6679,14 +6711,6 @@
 "rev": "2026-12-07",
 "revid": 272843901
 },
-"Krenglbach": {
-"name": "Andreas Wörgetter",
-"partei": "SPÖ",
-"wahljahr": 2021,
-"titel": "Krenglbach",
-"rev": "2026-04-26",
-"revid": 266510239
-},
 "Krensdorf": {
 "name": "Karl Izmenyi",
 "partei": "ÖVP",
@@ -6694,14 +6718,6 @@
 "titel": "Krensdorf",
 "rev": "2026-09-27",
 "revid": 270834381
-},
-"Kreuttal": {
-"name": "Markus Koller",
-"partei": "ÖVP",
-"wahljahr": 2020,
-"titel": "Kreuttal",
-"rev": "2026-04-29",
-"revid": 266580414
 },
 "Kreuzstetten": {
 "name": "Peter Ullmann",
@@ -7615,14 +7631,6 @@
 "rev": "2026-10-31",
 "revid": 271779758
 },
-"Loosdorf": {
-"name": "Thomas Vasku",
-"partei": "SPÖ",
-"wahljahr": 2025,
-"titel": "Loosdorf",
-"rev": "2026-08-30",
-"revid": 270104522
-},
 "Loretto (Burgenland)": {
 "name": "Markus Nitzky",
 "partei": "ÖVP",
@@ -8262,14 +8270,6 @@
 "titel": "Micheldorf",
 "rev": "2026-11-19",
 "revid": 272305013
-},
-"Micheldorf in Oberösterreich": {
-"name": "Horst Hufnagl",
-"partei": "SPÖ",
-"wahljahr": 2021,
-"titel": "Micheldorf in Oberösterreich",
-"rev": "2026-12-04",
-"revid": 272749799
 },
 "Michelhausen": {
 "name": "Bernhard Heinl",
@@ -9687,6 +9687,14 @@
 "rev": "2026-12-11",
 "revid": 272973721
 },
+"Ossiach": {
+"name": "Gernot Prinz",
+"partei": "FPÖ",
+"wahljahr": 2021,
+"titel": "Ossiach",
+"rev": "2026-12-17",
+"revid": 273138105
+},
 "Ostermiething": {
 "name": "Gerhard Holzner",
 "partei": "ÖVP",
@@ -9839,6 +9847,14 @@
 "rev": "2026-12-01",
 "revid": 272671878
 },
+"Patsch (Tirol)": {
+"name": "Andreas Danler",
+"partei": "Bürgermeisterliste Patsch",
+"wahljahr": 2022,
+"titel": "Patsch (Tirol)",
+"rev": "2026-12-17",
+"revid": 273143503
+},
 "Pattigham": {
 "name": "Johann Urwanisch",
 "partei": "ÖVP",
@@ -9886,6 +9902,14 @@
 "titel": "Pennewang",
 "rev": "2026-04-26",
 "revid": 266510277
+},
+"Perchtoldsdorf": {
+"name": "Andrea Kö",
+"partei": "ÖVP",
+"wahljahr": 2025,
+"titel": "Perchtoldsdorf",
+"rev": "2026-12-17",
+"revid": 273127940
 },
 "Perg": {
 "name": "Anton Froschauer",
@@ -12327,14 +12351,6 @@
 "rev": "2026-09-24",
 "revid": 270765606
 },
-"Schruns": {
-"name": "Jürgen Haller",
-"partei": "metnand för Schru",
-"wahljahr": 2025,
-"titel": "Schruns",
-"rev": "2026-11-25",
-"revid": 272463482
-},
 "Schröcken": {
 "name": "Stephan Schwarzmann",
 "partei": "",
@@ -13247,14 +13263,6 @@
 "rev": "2026-04-12",
 "revid": 266103283
 },
-"St. Jakob in Defereggen": {
-"name": "Ingo Hafele",
-"partei": "Für St. Jakob",
-"wahljahr": 2022,
-"titel": "St. Jakob in Defereggen",
-"rev": "2026-07-07",
-"revid": 268578929
-},
 "St. Jakob in Haus": {
 "name": "Franz Wallner",
 "partei": "Wir für St. Jakob",
@@ -13735,14 +13743,6 @@
 "rev": "2026-11-02",
 "revid": 271829293
 },
-"Stainach-Pürgg": {
-"name": "Roland Raninger",
-"partei": "ÖVP",
-"wahljahr": 2020,
-"titel": "Stainach-Pürgg",
-"rev": "2026-11-01",
-"revid": 271794914
-},
 "Stainz": {
 "name": "Karl Bohnstingl",
 "partei": "ÖVP",
@@ -13854,14 +13854,6 @@
 "titel": "Stegersbach",
 "rev": "2026-11-10",
 "revid": 272056761
-},
-"Steinach am Brenner": {
-"name": "Florian Riedl",
-"partei": "ÖVP",
-"wahljahr": 2022,
-"titel": "Steinach am Brenner",
-"rev": "2026-07-10",
-"revid": 268654242
 },
 "Steinakirchen am Forst": {
 "name": "Christian Lothspieler",
@@ -14071,6 +14063,14 @@
 "rev": "2026-05-14",
 "revid": 267061871
 },
+"Strassen (Tirol)": {
+"name": "Franz Webhofer",
+"partei": "Gemeinschaftsliste Strassen",
+"wahljahr": 2022,
+"titel": "Strassen (Tirol)",
+"rev": "2026-12-17",
+"revid": 273139205
+},
 "Strasshof an der Nordbahn": {
 "name": "Ludwig Deltl",
 "partei": "SPÖ",
@@ -14182,14 +14182,6 @@
 "titel": "Stubenberg (Steiermark)",
 "rev": "2026-09-12",
 "revid": 270434588
-},
-"Stuhlfelden": {
-"name": "Josef Voithofer",
-"partei": "ÖVP",
-"wahljahr": 2024,
-"titel": "Stuhlfelden",
-"rev": "2026-12-15",
-"revid": 273078752
 },
 "Stumm (Tirol)": {
 "name": "Franz Kolb",
@@ -14478,14 +14470,6 @@
 "titel": "Thaya (Niederösterreich)",
 "rev": "2026-08-28",
 "revid": 270042164
-},
-"Theresienfeld": {
-"name": "Ingrid Klauninger",
-"partei": "SPÖ",
-"wahljahr": 2025,
-"titel": "Theresienfeld",
-"rev": "2026-10-06",
-"revid": 271104217
 },
 "Thiersee": {
 "name": "Rainer Fankhauser",
@@ -16615,37 +16599,21 @@
 "rev": "2026-08-25",
 "revid": 269960529
 },
-"Aigen im Ennstal": {
-"name": "Thomas Klingler",
-"partei": "ÖVP",
-"wahljahr": 2020,
-"titel": "Aigen im Ennstal",
-"rev": "2026-12-18",
-"revid": 273152160
-},
-"Baden (Niederösterreich)": {
-"name": "Carmen Jeitler-Cincelli",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Baden (Niederösterreich)",
-"rev": "2026-12-17",
-"revid": 273143477
-},
-"Brixen im Thale": {
-"name": "Andreas Brugger",
+"Brixlegg": {
+"name": "Rudolf Puecher",
 "partei": "ÖVP",
 "wahljahr": 2022,
-"titel": "Brixen im Thale",
+"titel": "Brixlegg",
 "rev": "2026-12-18",
-"revid": 273148127
+"revid": 273161539
 },
 "Bruckneudorf": {
 "name": "Gerold Eder",
 "partei": "SPÖ",
 "wahljahr": 2022,
 "titel": "Bruckneudorf",
-"rev": "2026-12-17",
-"revid": 273126919
+"rev": "2026-12-19",
+"revid": 273185188
 },
 "Faistenau": {
 "name": "Gerald Klaushofer",
@@ -16653,47 +16621,63 @@
 "wahljahr": 2024,
 "titel": "Faistenau",
 "rev": "2026-12-18",
-"revid": 273150842
+"revid": 273162246
 },
-"Frankenfels": {
-"name": "Herbert Winter",
+"Kramsach": {
+"name": "Andreas Gang",
+"partei": "BLK",
+"wahljahr": 2022,
+"titel": "Kramsach",
+"rev": "2026-12-18",
+"revid": 273158515
+},
+"Krems in Kärnten": {
+"name": "Gottfried Kogler",
+"partei": "ÖVP",
+"wahljahr": 2021,
+"titel": "Krems in Kärnten",
+"rev": "2026-12-18",
+"revid": 273169209
+},
+"Krenglbach": {
+"name": "Andreas Wörgetter",
+"partei": "SPÖ",
+"wahljahr": 2021,
+"titel": "Krenglbach",
+"rev": "2026-12-18",
+"revid": 273169255
+},
+"Kreuttal": {
+"name": "Markus Koller",
 "partei": "ÖVP",
 "wahljahr": 2020,
-"titel": "Frankenfels",
-"rev": "2026-12-17",
-"revid": 273126081
-},
-"Gnas": {
-"name": "Gerhard Meixner",
-"partei": "ÖVP",
-"wahljahr": 2025,
-"titel": "Gnas",
-"rev": "2026-12-17",
-"revid": 273141904
-},
-"Großarl": {
-"name": "Johann Ganitzer",
-"partei": "SPÖ",
-"wahljahr": 2024,
-"titel": "Großarl",
-"rev": "2026-12-17",
-"revid": 273126984
-},
-"Innsbruck": {
-"name": "Johannes Anzengruber",
-"partei": "JA – Jetzt Innsbruck",
-"wahljahr": 2024,
-"titel": "Innsbruck",
-"rev": "2026-12-17",
-"revid": 273143145
+"titel": "Kreuttal",
+"rev": "2026-12-18",
+"revid": 273169572
 },
 "Leoben": {
 "name": "Kurt Wallner",
 "partei": "SPÖ",
 "wahljahr": 2025,
 "titel": "Leoben",
-"rev": "2026-12-17",
-"revid": 273142125
+"rev": "2026-12-19",
+"revid": 273184714
+},
+"Loosdorf": {
+"name": "Thomas Vasku",
+"partei": "SPÖ",
+"wahljahr": 2025,
+"titel": "Loosdorf",
+"rev": "2026-12-18",
+"revid": 273158886
+},
+"Micheldorf in Oberösterreich": {
+"name": "Horst Hufnagl",
+"partei": "SPÖ",
+"wahljahr": 2021,
+"titel": "Micheldorf in Oberösterreich",
+"rev": "2026-12-18",
+"revid": 273169586
 },
 "Oetz": {
 "name": "Hansjörg Falkner",
@@ -16701,38 +16685,54 @@
 "wahljahr": 2022,
 "titel": "Oetz",
 "rev": "2026-12-18",
-"revid": 273150862
+"revid": 273162336
 },
-"Ossiach": {
-"name": "Gernot Prinz",
-"partei": "FPÖ",
-"wahljahr": 2021,
-"titel": "Ossiach",
-"rev": "2026-12-17",
-"revid": 273138105
-},
-"Patsch (Tirol)": {
-"name": "Andreas Danler",
-"partei": "Bürgermeisterliste Patsch",
-"wahljahr": 2022,
-"titel": "Patsch (Tirol)",
-"rev": "2026-12-17",
-"revid": 273143503
-},
-"Perchtoldsdorf": {
-"name": "Andrea Kö",
-"partei": "ÖVP",
+"Schruns": {
+"name": "Jürgen Haller",
+"partei": "metnand för Schru",
 "wahljahr": 2025,
-"titel": "Perchtoldsdorf",
-"rev": "2026-12-17",
-"revid": 273127940
+"titel": "Schruns",
+"rev": "2026-12-18",
+"revid": 273167539
 },
-"Strassen (Tirol)": {
-"name": "Franz Webhofer",
-"partei": "Gemeinschaftsliste Strassen",
+"St. Jakob in Defereggen": {
+"name": "Ingo Hafele",
+"partei": "Für St. Jakob",
 "wahljahr": 2022,
-"titel": "Strassen (Tirol)",
-"rev": "2026-12-17",
-"revid": 273139205
+"titel": "St. Jakob in Defereggen",
+"rev": "2026-12-18",
+"revid": 273163276
+},
+"Stainach-Pürgg": {
+"name": "Roland Raninger",
+"partei": "ÖVP",
+"wahljahr": 2020,
+"titel": "Stainach-Pürgg",
+"rev": "2026-12-19",
+"revid": 273182691
+},
+"Steinach am Brenner": {
+"name": "Florian Riedl",
+"partei": "ÖVP",
+"wahljahr": 2022,
+"titel": "Steinach am Brenner",
+"rev": "2026-12-19",
+"revid": 273178507
+},
+"Stuhlfelden": {
+"name": "Josef Voithofer",
+"partei": "ÖVP",
+"wahljahr": 2024,
+"titel": "Stuhlfelden",
+"rev": "2026-12-18",
+"revid": 273159466
+},
+"Theresienfeld": {
+"name": "Ingrid Klauninger",
+"partei": "SPÖ",
+"wahljahr": 2025,
+"titel": "Theresienfeld",
+"rev": "2026-12-19",
+"revid": 273179543
 }
 }

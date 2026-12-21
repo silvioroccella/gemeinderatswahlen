@@ -2430,5 +2430,24 @@
   "erfasst": "2026-12-16",
   "datum": "2026-12-16",
   "datum_art": "im täglichen Abgleich erkannt"
+ },
+ {
+  "gkz": "10617",
+  "gemeinde": "Baumgarten",
+  "land": "Burgenland",
+  "alt": {
+   "name": "Kurt Fischer",
+   "partei": "SPÖ",
+   "gruppe": "SPÖ"
+  },
+  "neu": {
+   "name": "Stefan Semeliker",
+   "partei": "SPÖ",
+   "gruppe": "SPÖ"
+  },
+  "quelle": "Wikipedia, Artikel Baumgarten (Burgenland) (Revision vom 20.12.2026)",
+  "erfasst": "2026-12-21",
+  "datum": "2026-12-21",
+  "datum_art": "im täglichen Abgleich erkannt"
  }
 ]

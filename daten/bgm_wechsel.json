@@ -2468,5 +2468,24 @@
   "erfasst": "2026-12-22",
   "datum": "2026-12-22",
   "datum_art": "im täglichen Abgleich erkannt"
+ },
+ {
+  "gkz": "10712",
+  "gemeinde": "Mönchhof",
+  "land": "Burgenland",
+  "alt": {
+   "name": "Josef Kolby",
+   "partei": "ÖVP",
+   "gruppe": "ÖVP"
+  },
+  "neu": {
+   "name": "Lukas Rapp",
+   "partei": "ÖVP",
+   "gruppe": "ÖVP"
+  },
+  "quelle": "Wikipedia, Artikel Mönchhof (Revision vom 28.12.2026)",
+  "erfasst": "2026-12-28",
+  "datum": "2026-12-28",
+  "datum_art": "im täglichen Abgleich erkannt"
  }
 ]
